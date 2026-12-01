@@ -10,7 +10,7 @@ larch: ["18d113a5"]
 ---
 ![《餘燼》公開站首頁](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2026-11-25-ember-01.webp)
 
-《餘燼》是《最終遺忘的橘色餘燼》的重製版（原版是第二屆創作者挑戰的作品），現在在 Larch 市集上可以玩，另外也做了一個公開站：
+《餘燼》是重製版（原版是第二屆創作者挑戰的作品），現在在 Larch 市集上可以玩，另外也做了一個公開站：
 
 [餘燼 公開站](https://yazelin.github.io/larch-ember/)
 
