@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "《最終遺忘的橘色餘燼》重製版：一部按下開始就能看完的音樂小說"
+title: "《餘燼》重製版：一部按下開始就能看完的音樂小說"
 subtitle: "歌唱到哪裡，故事就走到哪裡。"
 date: 2026-10-29
 categories: [AI]
@@ -8,11 +8,11 @@ tags: [Larch, 視覺小說, 餘燼, 公開站, 原聲帶, 唱歌卡]
 author: Yaze Lin
 larch: ["18d113a5"]
 ---
-![《最終遺忘的橘色餘燼》公開站首頁](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2026-11-25-ember-01.webp)
+![《餘燼》公開站首頁](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2026-11-25-ember-01.webp)
 
-這是《最終遺忘的橘色餘燼》的重製版（原版是第二屆創作者挑戰的作品），現在在 Larch 市集上可以玩，另外也做了一個公開站：
+《餘燼》是《最終遺忘的橘色餘燼》的重製版（原版是第二屆創作者挑戰的作品），現在在 Larch 市集上可以玩，另外也做了一個公開站：
 
-[最終遺忘的橘色餘燼 公開站](https://yazelin.github.io/larch-ember/)
+[餘燼 公開站](https://yazelin.github.io/larch-ember/)
 
 ## 11 月 3 日更新：第 9 版
 
@@ -102,6 +102,6 @@ larch: ["18d113a5"]
 
 想要完整的感覺，還是到 Larch 上，戴上耳機從頭看一遍。
 
-[到 Larch 市集看《最終遺忘的橘色餘燼》](https://larch.ink/play/market/18d113a5-8a47-4ebf-a3ab-9e5b0751766e)
+[到 Larch 市集看《餘燼》](https://larch.ink/play/market/18d113a5-8a47-4ebf-a3ab-9e5b0751766e)
 
 在遊戲裡看完、逛逛公開站、聽聽原聲帶，挑一種適合自己的方式就好。
