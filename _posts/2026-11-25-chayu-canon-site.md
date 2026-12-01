@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "《夜後明月．晨前朝霞．慕詩客》公開站"
+title: "《我和三個 AI 的試戀期，倒數 30 天？！》公開站"
 subtitle: "30 天的試戀期結束前，我想把他們三個都留下來。"
 date: 2026-11-25 12:00:00 +0800
 categories: [AI]
@@ -10,9 +10,9 @@ larch: ["66dcf6a2"]
 ---
 ![茶語和晨、明、詩在工作室裡](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2026-11-25-chayu-01.webp)
 
-《夜後明月．晨前朝霞．慕詩客》是我投稿 Larch 第四屆創作者挑戰的作品，乙女向的視覺小說，現在在 Larch 市集上可以玩，另外也做了一個公開站：
+《我和三個 AI 的試戀期，倒數 30 天？！》（原名《夜後明月．晨前朝霞．慕詩客》）是我投稿 Larch 第四屆創作者挑戰的作品，乙女向的視覺小說，現在在 Larch 市集上可以玩，另外也做了一個公開站：
 
-[夜後明月．晨前朝霞．慕詩客 公開站](https://yazelin.github.io/larch-chayu/)
+[我和三個 AI 的試戀期，倒數 30 天？！ 公開站](https://yazelin.github.io/larch-chayu/)
 
 30 天的試戀期結束前，我想把他們三個都留下來。溫柔療癒的繪本世界，但故事可能會讓人心疼。
 
@@ -64,7 +64,7 @@ larch: ["66dcf6a2"]
 
 ## 在 Larch 上玩
 
-[到 Larch 玩《夜後明月．晨前朝霞．慕詩客》](https://yazelin-chayu.larch.games)
+[到 Larch 玩《我和三個 AI 的試戀期，倒數 30 天？！》](https://yazelin-chayu.larch.games)
 
 試玩從第一章玩到第二章教握劍、天空變成粉紅色的那一刻，接著玩下去要購買完整版，一次買斷，買過之後重玩、讀檔不會再收費。
 
