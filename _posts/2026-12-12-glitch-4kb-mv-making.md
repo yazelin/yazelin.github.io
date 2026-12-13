@@ -324,6 +324,6 @@ AI 先查到一個原因：每個鏡頭只取片段最前面那一截。H3 從�
 
 ## 原始碼和給 AI 的版本
 
-- 原始碼與工具：<https://github.com/yazelin/glitch-music/tree/main/mv>，分鏡表、時間軸、產圖與 Colab 腳本、驗收清單、合成頁都在這裡。
+- 原始碼與工具：<https://github.com/yazelin/glitch-music/tree/main/mv>，分鏡表、時間軸、產圖腳本、驗收清單、合成頁都在這裡；在 Colab 上跑 H3 的程式在 [mv/tools/colab](https://github.com/yazelin/glitch-music/tree/main/mv/tools/colab)。
 - 給 AI 代理照做的完整方法：<https://github.com/yazelin/glitch-music/blob/main/mv-making/SKILL.md>，換別的角色、別的歌也能照著走，可以直接放進 Claude Code。
 - 歌和動態歌詞在[格莉奇音樂站](https://yazelin.github.io/glitch-music/)，製作過程的圖和片段另外整理在[這一頁](https://yazelin.github.io/glitch-music/mv-making/)。
