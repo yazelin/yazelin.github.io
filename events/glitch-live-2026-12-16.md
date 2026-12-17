@@ -16,7 +16,7 @@ form_closed_message: 這場已經播完，不用報名。想看當晚的樣子�
 event_community_url: https://line.me/ti/g2/xshYqZH3DLsqO8XNipmG3abL_KM6DORU7da5Lw?utm_source=invitation&utm_medium=link_copy&utm_campaign=glitch-live-2026-12-16
 share-description: 12/16 格莉奇第一次正式在 YouTube 開台，從頭帶大家看完以她為原型的視覺小說《格莉奇與黑洞先生》，聊天室投票決定故事走向。直播已結束，可回看。
 ---
-> **這場已經結束。**[到 YouTube 回看當晚的直播 →](https://youtube.com/live/CYiGZqnE4vk)
+> **這場已經結束。**[到 YouTube 回看當晚的直播 →](https://youtube.com/live/CYiGZqnE4vk)　或到[直播記錄站](https://ai-workshop-backend.yazelinj303.workers.dev/live/lesson?id=1216)，整場分成 10 段，可以直接跳到想看的章節、看逐字稿。
 
 12 月 16 日晚上八點，格莉奇第一次正式開台。她從頭翻完我寫的視覺小說《格莉奇與黑洞先生》，一路看到最後一頁。直播約兩小時，同時上線最多 7 人。
 
@@ -35,4 +35,5 @@ share-description: 12/16 格莉奇第一次正式在 YouTube 開台，從頭帶�
 ## 想跟她聊
 
 - [YouTube 直播頁](https://youtube.com/live/CYiGZqnE4vk)
+- [直播記錄站（分段、逐字稿）](https://ai-workshop-backend.yazelinj303.workers.dev/live/lesson?id=1216)
 - LINE 社群：頁面上的社群連結加入，tag 她就會回。
