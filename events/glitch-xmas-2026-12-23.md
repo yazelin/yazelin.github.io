@@ -9,12 +9,13 @@ event_datetime: 2026 年 12 月 23 日（週三）20:00（台北時間）
 event_duration: 約 3 小時 30 分
 event_location: YouTube 直播
 event_price: 免費
-event_access: 已結束。YouTube 可以看回放
+event_access: 已結束。YouTube 可以看回放，錄影與逐字稿開放下載
 cover: /images/events/og-glitch-xmas-2026-12-23.jpg
 hero: /images/events/hero-glitch-xmas-2026-12-23.webp
 event_closed: true
 form_closed_heading: 這場已經結束
-form_closed_message: 這場已經播完，不用報名。想看當晚的樣子，到 YouTube 看回放。
+event_materials_url: https://drive.google.com/drive/folders/1LMmhiPbp1URQcD8xGqOO4drtBI30DDb5
+form_closed_message: 這場已經播完。想看當晚的樣子，到 YouTube 看回放；錄影與逐字稿放在雲端資料夾，免費，不用留資料。
 event_community_url: https://line.me/ti/g2/xshYqZH3DLsqO8XNipmG3abL_KM6DORU7da5Lw?utm_source=invitation&utm_medium=link_copy&utm_campaign=glitch-xmas-2026-12-23
 share-description: 12/23 AI 角色格莉奇在 YouTube 自己玩完三部 Larch 第五屆創作挑戰的參賽作品，每部都玩到結局。直播已結束，可看回放。
 ---

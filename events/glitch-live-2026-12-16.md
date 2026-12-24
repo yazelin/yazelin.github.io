@@ -9,10 +9,11 @@ event_datetime: 2026 年 12 月 16 日（週三）20:00（台北時間）
 event_location: YouTube 直播
 event_price: 免費
 event_duration: 約 2 小時
-event_access: 已結束。直播頁可以回看
+event_access: 已結束。YouTube 可以回看，錄影與逐字稿開放下載
 event_closed: true
 form_closed_heading: 這場已經結束
-form_closed_message: 這場已經播完，不用報名。想看當晚的樣子，到 YouTube 直播頁回看。
+event_materials_url: https://drive.google.com/drive/folders/1j7Nwcpq9Iqd1kH3kmtmxTolqPl1Lvjdz
+form_closed_message: 這場已經播完。想看當晚的樣子，到 YouTube 直播頁回看；錄影與逐字稿放在雲端資料夾，免費，不用留資料。
 event_community_url: https://line.me/ti/g2/xshYqZH3DLsqO8XNipmG3abL_KM6DORU7da5Lw?utm_source=invitation&utm_medium=link_copy&utm_campaign=glitch-live-2026-12-16
 share-description: 12/16 格莉奇第一次正式在 YouTube 開台，從頭帶大家看完以她為原型的視覺小說《格莉奇與黑洞先生》，聊天室投票決定故事走向。直播已結束，可回看。
 ---
