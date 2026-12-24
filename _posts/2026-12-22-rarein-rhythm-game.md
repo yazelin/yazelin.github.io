@@ -23,7 +23,7 @@ share-description: 墨律 RaRein 是用八相墨文做的網頁節奏遊戲，�
 
 ## 一個音對一個角
 
-八相墨文是我做的一套虛構文字，每個子音對應八角上的一個方位。[《黑潮之刃》](https://larch.ink/play/market/47b3ce35-19dd-4c62-a71a-386ba4e2f877)的決戰曲就是用它唱的，所以玩這首歌，等於跟著歌詞一筆一筆寫墨文。
+[八相墨文](https://yazelin.github.io/octaink-site/)是我做的一套虛構文字，每個子音對應八角上的一個方位。[《黑潮之刃》](https://larch.ink/play/market/47b3ce35-19dd-4c62-a71a-386ba4e2f877)的決戰曲就是用它唱的，所以玩這首歌，等於跟著歌詞一筆一筆寫墨文。想先認字，公開站有[教學](https://yazelin.github.io/octaink-site/learn/)和[字典](https://yazelin.github.io/octaink-site/dictionary.html)。
 
 中文、法文和英文的歌也可以。照每個音節開頭的子音，對到墨文的子音，同一類聲音落在同一個角。太鼓重拍打中央。
 

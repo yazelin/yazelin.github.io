@@ -46,6 +46,32 @@
   "badge": null
  },
  {
+  "title": "八相墨文",
+  "url": "https://yazelin.github.io/octaink-site/",
+  "img": "octaink.webp",
+  "desc": "一套虛構文字，用八角墨環上的方位和筆勢傳達意思。有生成器、字典、教學和練習，真的學得會。",
+  "made": [
+   "《墨的回信》《黑潮之刃》裡的字，和墨律 RaRein 的譜面，用的都是它"
+  ],
+  "series": [
+   {
+    "url": "https://larch.ink/play/market/47b3ce35-19dd-4c62-a71a-386ba4e2f877",
+    "title": "黑潮之刃"
+   },
+   {
+    "url": "https://yazelin.github.io/rarein/",
+    "title": "墨律 RaRein"
+   },
+   {
+    "url": "https://yazelin.github.io/octaink-site/story/moui.html",
+    "title": "墨的回信"
+   }
+  ],
+  "line": "八個角的字。首頁那個讀作「我們、等待、回應」，我唸完就開始等了。",
+  "kind": "play",
+  "badge": null
+ },
+ {
   "title": "LINE 貼圖製造機",
   "url": "https://yazelin.github.io/line-sticker-studio/",
   "img": "sticker-studio.webp",

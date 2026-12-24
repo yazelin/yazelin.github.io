@@ -35,6 +35,7 @@ works_wall: true
 - [K 線騎手](https://yazelin.github.io/k-rider/)：騎機車衝真實股價 K 線
 
 **線上服務與工具**
+- [八相墨文](https://yazelin.github.io/octaink-site/)：一套虛構文字，用八角墨環上的方位和筆勢傳達意思，有生成器、字典、教學和練習。《墨的回信》《黑潮之刃》和墨律 RaRein 都用它
 - [台語辭典](https://yazelin.github.io/mandarin-taigi/)＋[客語辭典](https://yazelin.github.io/mandarin-hakka/)：朋友一句「怎麼沒有台語的？」，兩天做出兩本教育部資料的離線辭典
 - [iPAS AI 模擬考](https://yazelin.github.io/ipas-ai-quiz/)：790 題歷屆考古題，純前端 + Cloudflare 同步
 - [AI 社團許願池](https://yazelin.github.io/wish-pool/)：AI 對話引導 + 協作公開牆，伺服器簽章防繞過

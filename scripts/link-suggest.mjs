@@ -14,6 +14,7 @@ function add(name, link, why) { if (!map.has(name)) map.set(name, { link, why })
 add('甲方思維', '{% post_url 2026-06-16-k-rider-case-study %}', '發包示範文(定義文未寫,先連這篇)');
 add('許願池', '{% post_url 2026-07-07-wish-pool %}', '設計篇');
 add('AI 願望池', '{% post_url 2026-07-07-wish-pool %}', '設計篇');
+add('八相墨文', 'https://yazelin.github.io/octaink-site/', '公開站:生成器、字典、教學、練習');
 add('About', '/about/', '關於頁');
 add('作品牆', '/#work', '首頁作品區');
 
