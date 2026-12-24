@@ -234,12 +234,11 @@ document.querySelectorAll('[data-ask]').forEach(btn => {
 });
 
 /* ---------- 訂閱與抖內 ---------- */
-// 兩顆鈕在全站導覽列上;別頁的「訂閱」是連到首頁 #subscribe,在首頁就地捲過去
-$('.cta-sub').addEventListener('click', e => {
-  e.preventDefault();
+// 兩顆鈕在全站導覽列上;「訂閱」開新分頁到格莉奇的 YouTube,首頁多一句她的反應。電子報在頁面下方 #subscribe
+$('.cta-sub').addEventListener('click', () => {
+  interrupt();
   chat('你', '（按了訂閱）', 'me');
-  $('#subscribe').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
-  setTimeout(() => $('#subscribe input[type=email]')?.focus({ preventScroll: true }), reduced ? 0 : 700);
+  say('你要訂閱我！到 YouTube 那邊再按一下確認就好。', { emote: 'happy', wave: true });
 });
 $('.cta-tip').addEventListener('click', () => {
   interrupt();

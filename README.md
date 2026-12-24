@@ -30,7 +30,7 @@
   左右邊界全站只有一個變數 `--gut`(超過 96rem 寬時把內容收在中間),所有東西都對齊這條線。
   字體只用三種角色:標題明體(英數 Noto Serif、中文 Noto Serif TC,英文撇號才不會變全形)、英文標籤與數字窄體(Barlow Condensed)、內文黑體;手寫楷書只留給首屏題目。
   進場淡入用 CSS 捲動時間軸(`animation-timeline: view()`),不支援的瀏覽器直接顯示。色帶、頁首、頁尾跟著亮暗切換(`--band-bg` 與 `light-dark()`),只有首屏直播台永遠是深的。
-  全站頂端一條黏住的導覽列上有「訂閱」(首頁就地捲到 email 訂閱,別頁連到 `/#subscribe`)與「抖內一杯咖啡」(Buy Me a Coffee)。
+  全站頂端一條黏住的導覽列上有「訂閱格莉奇」(開她的 YouTube 訂閱確認,手機只顯示「訂閱」;電子報在首頁 `#subscribe`)與「抖內一杯咖啡」(Buy Me a Coffee)。
   左右邊界統一用 CSS 變數 `--gut`,台裡的資訊列、白板、字幕都對齊導覽列。台頂端資訊列裡是她的 4KB 記憶體條:八格,看一件作品寫一格,再看一次搬到最新,
   滿了擠掉最舊的一件,回訪時她只叫得出還留在條裡的(localStorage `glitch_visit.mem`)。
 - 驗收:`node scripts/audit.mjs / /blog/ ...`(axe 對比/標籤/標題層級+橫向捲動,淺深×桌機手機)、
