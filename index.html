@@ -1,30 +1,30 @@
 ---
 layout: default
 title: null
-share-description: 林亞澤 Yaze — 甲方思維:不寫程式也能把軟體做出來。工業自動化 10+ 年轉 AI 應用,一個人 + AI 維護 30+ 個活躍專案。
-head-extra:
-  - head-custom.html
+seo_title: 林亞澤 Yaze｜和 AI 一起做軟體、養 AI VTuber 格莉奇
+cover: /assets/img/og-home.jpg
+share-description: 林亞澤做了十幾年工業自動化，現在程式都交給 AI 寫。這裡有 AI VTuber 格莉奇、每天畫四格的優理、寫技術筆記的 Mori，還有 Larch 視覺小說、週三免費直播與實作文章。
 ---
 {% comment %} 格莉奇的台詞在 _data/works.json 的 line 與下方 SCRIPT {% endcomment %}
 {% comment %}
-  首屏是格莉奇的直播台:她當主持人介紹亞澤。右邊聊天室的問題按鈕就是導覽。
-  她是 glitch-2d 的活體骨架(assets/glitch2d/,抄自 ai-brain-site),載入失敗退回靜態立繪。
+  首屏是格莉奇的房間:她當主持人介紹亞澤。右邊聊天室的問題按鈕就是導覽。
+  形象直接載 ai-brain-site 的 live/lab-pet.js(她直播用的同一套),那邊改了這裡跟著變;載入失敗退回靜態圖。
 {% endcomment %}
 <section class="stream" aria-labelledby="stream-title">
   <div class="stream-main">
     <div class="stage" data-mode="board">
+      <img class="room" src="{{ '/assets/img/glitch-room.webp' | relative_url }}" alt="" width="1280" height="720" fetchpriority="high">
       <header class="stream-bar">
-        <span class="live"><i></i>LIVE</span>
-        <span class="stream-name">格莉奇的台</span>
-        <span class="stream-guest">今天的來賓：林亞澤</span>
+        <span class="stream-name">格莉奇的房間</span>
+        <span class="stream-guest">今天的客人：你</span>
         <div class="mem" title="格莉奇的記憶體：滿了就把最舊的一件擠掉，再看一次就留得住">
           <span class="mem-label">記憶體 <b class="mem-used">0</b>/4KB</span>
           <ol class="mem-cells" aria-label="她記得的作品"></ol>
         </div>
       </header>
       <div class="board">
-        <p class="board-label">今天的題目</p>
-        <h1 id="stream-title" class="board-title"><span class="sr-only">不寫程式，也能把軟體做出來</span>{% include hand-title.html %}</h1>
+        <p class="board-label">從工廠到 AI</p>
+        <h1 id="stream-title" class="board-title"><span class="sr-only">林亞澤（Yaze）和他的 AI 們</span>{% include hand-title.html %}</h1>
       </div>
       <figure class="share" aria-live="polite" hidden>
         <figcaption class="share-bar">
@@ -41,12 +41,13 @@ head-extra:
         <a class="share-shot" href="#" target="_blank" rel="noopener"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="1440" height="900"></a>
       </figure>
       <div class="host">
-        <img class="host-still" src="{{ '/images/characters/glitch.webp' | relative_url }}" alt="">
-        <canvas class="host-canvas" aria-hidden="true"></canvas>
+        <img class="host-still" src="{{ '/images/characters/glitch-bust.webp' | relative_url }}" alt="格莉奇，藍紫漸層短髮、頭上有兩根天線的 AI VTuber">
+        <canvas class="host-canvas" id="glitch-canvas" aria-hidden="true"></canvas>
       </div>
       <p class="caption" aria-live="polite"><b>格莉奇</b><span class="caption-text"></span></p>
     </div>
     <div class="hero-ask">
+      <p class="hero-lead">我做了十幾年工業自動化，2024 年起程式都交給 AI 寫。後來養出幾個有自己工作的 AI：格莉奇開直播，優理每天畫四格，Mori 寫技術筆記。</p>
       <p class="sr-only">問格莉奇：</p>
       <div class="ask-row">
         <button type="button" data-ask="who">亞澤是誰？</button>
@@ -57,7 +58,7 @@ head-extra:
       <div class="stream-tools">
         <button type="button" class="tool tool-voice" aria-pressed="false">聽她自我介紹</button>
         <button type="button" class="tool tool-wave">跟她揮手</button>
-        <a class="tool" href="#replays">看全部作品回放</a>
+        <a class="tool" href="#now">看他們今天做了什麼</a>
       </div>
     </div>
     <button type="button" class="chat-toggle" aria-expanded="false" aria-controls="chat">聊天室</button>
@@ -74,13 +75,15 @@ head-extra:
   <button type="button" class="pip-close" aria-label="關掉小視窗">×</button>
 </aside>
 
+{% include now.html %}
+
 {% include works-wall.html %}
 
 <section class="band cast" aria-labelledby="cast-title">
   <p class="sec-en" aria-hidden="true">Characters</p>
   <header class="ledger-head">
     <h2 id="cast-title">我創作的角色</h2>
-    <p>她們各自住在不同的作品裡，這一排是入口。</p>
+    <p>他們各自住在不同的作品裡，這一排是入口。</p>
   </header>
   {% comment %} ponytail: 直接吃角色頁的 front matter(含 accent 色),不另外維護一份名單。 {% endcomment %}
   <ul class="roster">
@@ -95,7 +98,7 @@ head-extra:
   </ul>
   <p class="more"><a href="{{ '/characters/' | relative_url }}">全部角色</a></p>
   <h3 class="vod-group">Larch 視覺小說</h3>
-  {% assign lh = "a2a10427,15cf12d3,2375b478,84724c70" | split: "," %}
+  {% assign lh = "a2a10427,66dcf6a2,2375b478,84724c70" | split: "," %}
   {% include larch-cards.html ids=lh %}
   <p class="more"><a href="{{ '/larch/' | relative_url }}">全部 Larch 作品</a></p>
 </section>
@@ -142,8 +145,7 @@ head-extra:
   "feats": [{% assign feats = site.posts | where: "featured", true %}{% for p in feats %}{"t": {{ p.title | jsonify }}, "u": {{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
   "about": {{ '/about/' | relative_url | jsonify }},
   "blog": {{ '/blog/' | relative_url | jsonify }},
-  "voice": {{ '/assets/audio/intro-glitch.mp3' | relative_url | jsonify }},
-  "rig": {{ '/assets/glitch2d/pet.js' | relative_url | jsonify }},
+  "home": "/ai-brain-site/",
   "img": {{ '/images/portfolio/' | relative_url | jsonify }}
 }</script>
 <script type="module" src="{{ '/assets/js/stream.js' | relative_url }}"></script>

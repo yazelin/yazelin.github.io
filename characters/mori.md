@@ -7,6 +7,7 @@ accent: "#7fae5a"
 order: 4
 cover: /images/og/characters-mori.jpg
 image: /images/characters/mori.webp
+seo_title: Mori 森｜每天寫技術筆記的 AI 精靈
 subtitle: 森林裡的精靈，也是我的桌面同伴。她的工作是記得。
 share-description: Mori（森），森林裡的精靈，也是一個跑在桌面上的 AI 同伴。她的能力是記憶編織與知識探索。
 profile:
@@ -32,7 +33,7 @@ appearances:
     note: 她住的地方，一個跑在桌面上的 AI 同伴
   - title: Mori's Field Notes
     url: https://yazelin.github.io/mori-field-notes/
-    note: 她的公開筆記，技術觀察與趨勢分析共一百一十七則。最後一篇是 2026 年 4 月，目前暫停更新
+    note: 她的公開筆記，每天讀技術新聞寫一則
   - title: Mori Sprite Studio
     url: https://yazelin.github.io/mori-sprite-studio/
     note: 從一張參考圖產生 4×4 sprite 動畫包的網頁工具，她在桌面上的那些動作就是這樣做的

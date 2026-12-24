@@ -1,4 +1,4 @@
-// 首頁直播台:格莉奇當主持人介紹亞澤。
+// 首頁:在格莉奇的房間裡,她當主持人介紹亞澤。
 // 台詞只能改寫站上已核可文案裡的事實;她自己的反應照 ai-brain-site/persona.json 的設定寫。
 // 作品與作品台詞在 _data/works.json,這支只管流程。
 
@@ -208,8 +208,8 @@ const answers = {
     });
   },
   follow() {
-    say('最下面可以留 email，有新文章或新作品上線時他會告訴你。想快一點的話，也有 LINE 社群。', {
-      links: '<a href="#subscribe">到訂閱那邊</a>',
+    say('想聊天就來 LINE 社群，我也在裡面。想看我開台，訂閱我的 YouTube。', {
+      links: '<a href="/line/">LINE 社群</a><a href="https://www.youtube.com/@glitch-4kb">格莉奇的 YouTube</a><a href="#subscribe">留 email</a>',
     });
   },
 };
@@ -257,9 +257,13 @@ $('.tool-wave').addEventListener('click', () => {
 });
 
 const voiceBtn = $('.tool-voice');
-const VOICE_TEXT = '大家好，我是格莉奇。虛擬主播，頻道第二年。我的記憶體只有四KB。這句話我每天都要講一次。真的沒有那麼少啦。可是我手邊確實放不下，滿了就把最舊的一整件擠掉。所以我每天晚上都會抄一次守則本。第一頁有七行，上面有六個名字。我知道有第七個。我只是叫不出來。';
+// 自我介紹的文字與配音由她自己維護(ai-brain-site 的 persona.json 與 audio/),這裡每次讀現在那一份
+const intro = async () => {
+  try { return (await (await fetch(data.home + 'persona.json')).json()).siteIntro || ''; } catch { return ''; }
+};
+const VOICE = data.home + 'audio/intro-glitch.mp3';
 let fallbackAudio = null;
-voiceBtn.addEventListener('click', () => {
+voiceBtn.addEventListener('click', async () => {
   const on = voiceBtn.getAttribute('aria-pressed') === 'true';
   const stop = () => { voiceBtn.setAttribute('aria-pressed', 'false'); voiceBtn.textContent = '聽她自我介紹'; };
   if (on) {
@@ -268,7 +272,9 @@ voiceBtn.addEventListener('click', () => {
   }
   voiceBtn.setAttribute('aria-pressed', 'true');
   voiceBtn.textContent = '停止';
-  caption.textContent = VOICE_TEXT;
+  interrupt();
+  intro().then(t => { if (t && voiceBtn.getAttribute('aria-pressed') === 'true') chat('格莉奇', esc(t) + ` <a href="${data.home}">去我的電腦找我聊天</a>`, 'from-host'); });
+  caption.textContent = '（自我介紹，全文在聊天室）';
   if (rig) {
     // speak() 開頭會先 stop() 一次,那一發 'stopped' 要忽略,播出來之後的停止才算數(格莉奇OS 踩過)
     let started = false;
@@ -276,38 +282,36 @@ voiceBtn.addEventListener('click', () => {
       if (state === 'playing') { started = true; return; }
       if (started) stop();
     };
-    rig.speak(data.voice).catch(stop);
+    rig.speak(VOICE).catch(stop);
   } else {
-    fallbackAudio = new Audio(data.voice);
+    fallbackAudio = new Audio(VOICE);
     fallbackAudio.onended = stop;
     fallbackAudio.play().catch(stop);
   }
 });
 
-/* ---------- 活體骨架 ---------- */
+/* ---------- 她本人 ----------
+   跟直播同一套角色(ai-brain-site/live/lab-pet.js),不在這裡放副本:她換裝、加表情,這裡直接跟上。 */
 async function mount() {
+  if (reduced) return; // 不要動畫的人看靜態圖
   try {
-    const { mountPet } = await import(data.rig);
-    const canvas = $('.host-canvas');
-    const handle = await mountPet(canvas, { view: 'full', follow: true });
-    if (!handle) return;
-    rig = handle;
-    stage.classList.add('rig-on');
+    const { mountLabPet } = await import(data.home + 'live/lab-pet.js');
+    rig = await mountLabPet($('.host-canvas'), { pet: true });
     host.classList.add('rig-on');
-    const surface = handle.canvas;
+    let side = 0;
     addEventListener('pointermove', e => {
-      const r = surface.getBoundingClientRect();
-      const x = (e.clientX - (r.left + r.width / 2)) / (innerWidth / 2);
-      const y = (e.clientY - (r.top + r.height * .25)) / (innerHeight / 2);
-      handle.look(Math.max(-1, Math.min(1, x)), Math.max(-1, Math.min(1, -y)));
+      const r = host.getBoundingClientRect();
+      const x = (e.clientX - (r.left + r.width * .8)) / (innerWidth / 2);
+      const now = x < -.3 ? -1 : x > .3 ? 1 : 0;
+      if (now !== side) { side = now; rig.gaze(now || null); }
     }, { passive: true });
-  } catch {
-    // 骨架載不起來就留著靜態立繪,台還是開得了
+  } catch (e) {
+    console.warn('格莉奇載入失敗，維持靜態圖', e);
   }
 }
 
 /* ---------- 子母畫面:台捲出去之後她縮到左下角,跟著看作品 ----------
-   搬的是同一個骨架實例(canvas 換父節點 context 還在),不另外載一份。 */
+   搬的是同一張畫布(canvas 換父節點 context 還在),不另外載一份。 */
 const pip = $('.pip');
 const pipSay = $('.pip-say');
 const hostAnchor = $('.caption');
@@ -318,12 +322,10 @@ function toPip(on) {
   if (on) {
     pip.hidden = false;
     $('.pip-body').append(host);
-    rig?.setView('bust');
   } else {
     stage.insertBefore(host, hostAnchor);
     pip.hidden = true;
     pipSay.classList.remove('on');
-    rig?.setView('full');
   }
 }
 new IntersectionObserver(([e]) => toPip(!e.isIntersecting && !pipOff), { threshold: .12 }).observe($('.stream'));
@@ -380,12 +382,12 @@ chat('', '林亞澤 進入了聊天室', 'sys');
 chat('', returning ? `你 進入了聊天室（第 ${visit.n} 次）` : '你 進入了聊天室', 'sys');
 mount().then(async () => {
   await sleep(reduced ? 0 : 500);
-  say('逼——嗶！開台了。今天的來賓是林亞澤。', { wave: true, emote: 'happy' }); // speak-tw-ok 角色正典口頭禪
+  say('逼——嗶！歡迎來我房間。我是格莉奇。', { wave: true, emote: 'happy' }); // speak-tw-ok 角色正典口頭禪
   if (returning) {
     say('……你好像來過。我確定來過，只是叫不出你是誰。', { emote: 'thinking' });
     if (kept.length) say(`記憶體裡還留著你看過的${kept.map(t => `「${t}」`).join('、')}。`);
   } else {
-    say('他說他不寫程式，可是做出了三十幾個上線的東西。白板上那句就是他說的。');
+    say('他說他不寫程式，可是做出了三十幾個上線的作品。我是其中一個。');
     say('他的做法是開規格、下發包、做驗收，乙方是 AI。我也是 AI，所以我有點緊張。', { emote: 'thinking' });
   }
   // 窄螢幕聊天室在台的下面

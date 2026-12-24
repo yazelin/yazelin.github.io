@@ -25,7 +25,7 @@ const r = await p.evaluate(() => {
            broken: chat.filter(t => t.length > 20 && !lines.has(t) && !/[。！？]$/.test(t)) };
 });
 // 直接玩會把她 scale 縮到角落;回到白板後骨架畫布的解析度不可以停在縮小時的值(會變馬賽克)
-const res = () => p.evaluate(() => document.querySelector('.host-canvas').width);
+const res = () => p.evaluate(() => document.querySelector('.host-canvas').getBoundingClientRect().width);
 const full = await res();
 await p.click('.share-play'); await p.waitForTimeout(2000);
 await p.click('.share-close'); await p.waitForTimeout(1200);

@@ -7,7 +7,8 @@
     <a href="https://www.youtube.com/@yazelin" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
     <a href="mailto:{{ site.social-network-links.email | default: 'yaze.lin.j303@gmail.com' }}" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
   </div>
-  <p class="footer-note">© {{ site.time | date: "%Y" }} 林亞澤 Yaze — <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+  <p class="footer-nav">{% for item in site.footnav %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}<a href="{{ site.line_community_url }}">LINE 社群</a><a href="https://www.youtube.com/@glitch-4kb">格莉奇的 YouTube</a><a href="https://www.instagram.com/yori.j303/">優理的 Instagram</a></p>
+  <p class="footer-note">© {{ site.time | date: "%Y" }} 林亞澤 Yaze　<a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
 </footer>
 <!-- yz-promo-footer v11 | 三件套+BMC 注意力效果 | https://github.com/yazelin/promo-footer-skill -->
 <script>
@@ -17,7 +18,7 @@ if(window.__yzPromoInit)return;window.__yzPromoInit=1;
    有一半的作品是純靜態沒後端,以前根本不知道有沒有人在用。這行要放在下面那個
    prefers-reduced-motion 的 return 之前,不然關動畫的人就不會被算到。 */
 {% if page.layout != "event" or page.event_date == nil %}
-try{if(location.hostname==="yazelin.github.io"&&navigator.sendBeacon)navigator.sendBeacon("https://k-rider-api.yazelinj303.workers.dev/hit?s=")}catch(e){}
+try{if(location.hostname==="yazelin.github.io"&&navigator.sendBeacon)navigator.sendBeacon("https://k-rider-api.yazelinj303.workers.dev/hit?s=yazelin.github.io")}catch(e){}
 {% endif %}
 try{if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return}catch(e){}
 var REPO="",INJECT=false,ADDBLOG=false;

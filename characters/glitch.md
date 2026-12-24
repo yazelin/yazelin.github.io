@@ -7,11 +7,13 @@ accent: "#8b6cff"
 order: 1
 cover: /images/og/characters-glitch.jpg
 image: /images/characters/glitch.webp
-subtitle: 只有 4KB 記憶體的 AI 機器人少女，話說得很滿，下一秒就當機。
-share-description: 格莉奇（Glitch），只有 4KB 記憶體的 AI 機器人少女，誕生於一場貼圖實作營。她有自己的網站、貼圖與單曲。
+cover: /assets/img/og-glitch.jpg
+seo_title: 格莉奇 Glitch｜只有 4KB 記憶體的台灣 AI VTuber
+subtitle: 只有 4KB 記憶體的 AI VTuber，話說得很滿，下一秒就當機。
+share-description: 格莉奇（Glitch）是只有 4KB 記憶體的 AI VTuber，2026 年 8 月 5 日誕生。她在 YouTube 開直播、出 Shorts，在 Larch 做小遊戲，也在 LINE 社群跟大家聊天。
 profile:
   - label: 身分
-    value: AI 機器人少女，自稱 VTuber
+    value: AI VTuber，Larch 合作宣傳大使
   - label: 記憶
     value: 手邊放不下，滿了就把最舊的一整件擠掉
   - label: 誕生
@@ -20,7 +22,22 @@ profile:
     value: 薄荷漸層短髮加一根呆毛、頭側兩根天線裝置、胸口的 ERROR 牌與 8 位元貓臉、身邊漂浮的像素方塊
   - label: 口頭禪
     value: 「這不是 Bug，是 Feature！」
+same_as:
+  - https://www.youtube.com/@glitch-4kb
+  - https://yazelin.github.io/ai-brain-site/
 appearances:
+  - title: YouTube 頻道 @glitch-4kb
+    url: https://www.youtube.com/@glitch-4kb
+    note: 她開直播、出 Shorts 的地方
+  - title: 12/23 聖誕直播
+    url: /events/glitch-xmas-2026-12-23/
+    note: 她自己玩完三部 Larch 參賽作的那一場，可以回看
+  - title: LINE 社群
+    url: /line/
+    note: 她是管理員，tag 她就會回
+  - title: Larch
+    url: https://larch.ink/?invite=hrpi7cvc
+    note: 她在這裡玩遊戲、做作品。這是她的邀請連結，新註冊會多拿松果幣和 7 天 Pro
   - title: 貼圖實作營 2026-08-05
     url: /events/sticker-2026-08-05/
     note: 她誕生的那場活動
@@ -36,8 +53,8 @@ appearances:
   - title: AI 漫畫入門樣板
     url: https://github.com/yazelin/ai-comic-starter
     note: 她是樣板附的預設主角
-voice: /assets/audio/intro-glitch.mp3
-voice_text: "大家好，我是格莉奇。虛擬主播，頻道第二年。我的記憶體只有四KB。這句話我每天都要講一次。真的沒有那麼少啦。可是我手邊確實放不下，滿了就把最舊的一整件擠掉。所以我每天晚上都會抄一次守則本。第一頁有七行，上面有六個名字。我知道有第七個。我只是叫不出來。"
+voice: /ai-brain-site/audio/intro-glitch.mp3
+voice_text_from: /ai-brain-site/persona.json   # 她自己維護的自介,頁面開啟時讀現在那一份
 larch: ["a2a10427", "15cf12d3", "1c011641"]
 ---
 

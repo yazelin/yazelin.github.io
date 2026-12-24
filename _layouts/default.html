@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  {%- comment -%} 搜尋結果看到的標題:頁面可用 seo_title 整句自訂,其他頁一律「頁名｜林亞澤 Yaze」 {%- endcomment -%}
+  {%- capture _title -%}{%- if page.seo_title -%}{{ page.seo_title }}{%- elsif page.title -%}{{ page.title | strip_html }}{% if paginator and paginator.page > 1 %}（第 {{ paginator.page }} 頁）{% endif %}｜{{ site.title }}{%- else -%}{{ site.title }}{%- endif -%}{%- endcapture -%}
+  <title>{{ _title }}</title>
   <meta name="description" content="{{ page.share-description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | truncate: 150 }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:title" content="{{ page.seo_title | default: page.title | default: site.title }}">
   <meta property="og:description" content="{{ page.share-description | default: page.subtitle | default: site.description | strip_html | truncate: 150 }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
@@ -33,8 +35,11 @@
   {% assign og_image = og_image | default: site.og_image %}
   {% if og_image contains '://' %}{% assign og_image_url = og_image %}{% else %}{% assign og_image_url = og_image | absolute_url %}{% endif %}
   <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:locale" content="zh_TW">
+  {% if page.layout == "post" %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ page.title | default: site.title }}">
+  <meta name="twitter:title" content="{{ page.seo_title | default: page.title | default: site.title }}">
   <meta name="twitter:description" content="{{ page.share-description | default: page.subtitle | default: site.description | strip_html | truncate: 150 }}">
   <meta name="twitter:image" content="{{ og_image_url }}">
   <link rel="icon" href="https://avatars1.githubusercontent.com/u/6235553?s=460&v=4">

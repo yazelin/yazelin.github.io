@@ -12,6 +12,7 @@ layout: default
     members_wide true 時成員縮圖放大(對照圖那種橫幅內容看得清楚)
     appearances  在哪裡遇得到,list of {title, url, note}
     voice        自我介紹配音的檔案路徑(相對站台根目錄)。填了才長出播放鈕
+    voice_text_from  逐字稿放在別處時的 JSON 網址(讀 siteIntro 欄),頁面開啟時才讀
     voice_text   那段配音的逐字稿。跟 voice 一起填,聽不到的人也讀得到
   正文(Markdown)寫在 front matter 之後,顯示在基本資料與成員/連結之間。
 {% endcomment %}
@@ -22,7 +23,8 @@ layout: default
     <div class="char-intro">
       {% if page.voice %}
       <button class="char-say" data-src="{{ page.voice | relative_url }}" aria-pressed="false"><b>▶</b>聽{{ page.title }}說</button>
-      {% if page.voice_text %}<p class="char-said">{{ page.voice_text }}</p>{% endif %}
+      {% if page.voice_text %}<p class="char-said">{{ page.voice_text }}</p>{% elsif page.voice_text_from %}<p class="char-said" data-from="{{ page.voice_text_from }}" hidden></p>
+      <script>(async p => { try { p.textContent = (await (await fetch(p.dataset.from)).json()).siteIntro || ''; p.hidden = !p.textContent; } catch {} })(document.querySelector('.char-said[data-from]'));</script>{% endif %}
       {% endif %}
       {% if page.profile %}
       <dl class="char-profile">

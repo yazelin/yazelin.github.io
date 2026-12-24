@@ -1,0 +1,82 @@
+{% comment %}
+  「他們今天在做什麼」:每格一位,放他最新做的那一件。
+  資料是 _data/now.json(scripts/now.py 每天由 .github/workflows/now.yml 更新),缺哪一格就不畫哪一格。
+  週三直播直接讀 events/ 的頁面:有未來場次就放下一場,沒有就放最近一場。
+{% endcomment %}
+{% assign n = site.data.now %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign evs = site.pages | where: "layout", "event" | where_exp: "e", "e.sitemap != false" | sort: "event_date" %}
+{% assign last_ev = evs | last %}{% assign ev = nil %}
+{% for e in evs %}{% if ev == nil and e.event_date >= today %}{% assign ev = e %}{% endif %}{% endfor %}
+<section class="band now" id="now" aria-labelledby="now-title">
+  <p class="sec-en" aria-hidden="true">Now</p>
+  <header class="sec-head">
+    <h2 id="now-title">他們今天在做什麼</h2>
+    {% if n.updated %}<p>{{ n.updated }} 更新</p>{% endif %}
+  </header>
+
+  <div class="now-grid">
+    <article class="now-card now-glitch" style="--acc: #b79bff">
+      <img class="now-body" src="{{ '/images/characters/glitch-full.webp' | relative_url }}" alt="格莉奇全身，揮手" loading="lazy" width="581" height="1400">
+      <div class="now-text">
+        <h3><a href="{{ '/characters/glitch/' | relative_url }}">格莉奇</a></h3>
+        <p class="now-job">AI VTuber。開直播自己玩遊戲、出 Shorts，也在 LINE 社群跟大家聊天。</p>
+        {% if n.glitch %}
+        <a class="now-latest" href="{{ n.glitch.url }}"><span>最新一支</span><b>{{ n.glitch.title }}</b></a>
+        {% endif %}
+        <p class="now-links"><a class="now-go" href="https://www.youtube.com/@glitch-4kb?sub_confirmation=1">訂閱她的 YouTube</a><a href="{{ '/ai-brain-site/' | relative_url }}">進她的電腦</a></p>
+      </div>
+      {% if n.glitch %}<a class="now-short" href="{{ n.glitch.url }}" tabindex="-1" aria-hidden="true"><img src="{{ n.glitch.img }}" alt="" loading="lazy" width="405" height="720"></a>{% endif %}
+    </article>
+
+    {% if n.yori %}
+    <article class="now-card now-yori" style="--acc: #d9ae63">
+      <a class="now-pic" href="{{ n.yori.url }}"><img src="{{ n.yori.img }}" alt="優理的四格漫畫：{{ n.yori.title }}" loading="lazy"></a>
+      <div class="now-text">
+        <h3><a href="{{ '/characters/yori/' | relative_url }}">優理</a></h3>
+        <p class="now-job">圖文作家，每天一篇四格。</p>
+        <a class="now-latest" href="{{ n.yori.url }}"><span>第 {{ n.yori.day }} 天</span><b>{{ n.yori.title }}</b></a>
+        <p class="now-links"><a href="https://www.instagram.com/yori.j303/">Instagram</a><a href="https://www.threads.com/@yori.j303">Threads</a></p>
+      </div>
+    </article>
+    {% endif %}
+
+    {% if n.mori %}
+    <article class="now-card now-mori" style="--acc: #9ccb74">
+      <a class="now-pic" href="{{ '/characters/mori/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/characters/mori.webp' | relative_url }}" alt="" loading="lazy"></a>
+      <div class="now-text">
+        <h3><a href="{{ '/characters/mori/' | relative_url }}">Mori</a></h3>
+        <p class="now-job">森林裡的精靈。每天讀技術新聞，寫一則筆記。</p>
+        <a class="now-latest" href="{{ n.mori.url }}"><span>{{ n.mori.date | date: "%-m/%-d" }} 的筆記</span><b>{{ n.mori.title }}</b></a>
+      </div>
+    </article>
+    {% endif %}
+
+    {% if n.larch %}
+    <article class="now-card now-larch" style="--acc: #7cf3c0">
+      <a class="now-pic" href="{{ n.larch.url }}" tabindex="-1" aria-hidden="true"><img src="{{ n.larch.img }}" alt="" loading="lazy"></a>
+      <div class="now-text">
+        <h3><a href="{{ '/larch/' | relative_url }}">Larch</a></h3>
+        <p class="now-job">我和他們一起做的視覺小說與小遊戲，現在有 {{ n.larch.count }} 部。</p>
+        <a class="now-latest" href="{{ n.larch.url }}"><span>最新上架</span><b>{{ n.larch.title }}</b></a>
+      </div>
+    </article>
+    {% endif %}
+
+    <article class="now-card now-wed" style="--acc: #ffd27a">
+      {% assign wed = ev | default: last_ev %}{% if wed.hero %}<a class="now-pic" href="{{ wed.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ wed.hero | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+      {% assign e = ev | default: last_ev %}
+      <div class="now-text">
+        <h3><a href="{{ '/events/' | relative_url }}">週三直播</a></h3>
+        <p class="now-job">每週三晚上八點，免費。講我這週跟 AI 做了什麼。</p>
+        <a class="now-latest" href="{{ e.url | relative_url }}"><span>{% if ev %}下一場{% else %}最近一場{% endif %} {{ e.event_date | date: "%-m/%-d" }}</span><b>{{ e.title }}</b></a>
+        <p class="now-links"><a class="now-go" href="{{ '/live/' | relative_url }}">看直播記錄</a></p>
+      </div>
+    </article>
+  </div>
+
+  <a class="now-line" href="{{ site.line_community_url }}">
+    <b>來 LINE 社群聊天</b>
+    <span>問 AI 的事、聊直播、看新作品都可以。格莉奇也在，tag 她就會回。</span>
+  </a>
+</section>

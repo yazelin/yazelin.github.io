@@ -1,23 +1,69 @@
-<!-- 注入給搜尋引擎與 AI(AEO/GEO)的結構化資料。Beautiful Jekyll 的 head 會 include 本檔。 -->
+<!-- 給搜尋引擎與 AI 的結構化資料:每頁都有「人」與「網站」,再依頁面種類加文章、活動、角色。 -->
+{%- assign _home = site.url | append: "/" -%}
+{%- capture _desc -%}{{ page.share-description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 200 }}{%- endcapture -%}
+{%- assign _url = page.url | absolute_url -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Yaze's Blog",
-  "url": "{{ site.url }}{{ site.baseurl }}/",
-  "inLanguage": "zh-Hant",
-  "author": {
-    "@type": "Person",
-    "name": "林亞澤 Yaze",
-    "alternateName": "yazelin",
-    "url": "{{ site.url }}{{ site.baseurl }}/",
-    "image": "{{ site.avatar }}",
-    "jobTitle": "Software Developer",
-    "description": "台灣的軟體開發者,從工業自動化系統整合轉做 AI 應用與互動網頁。",
-    "sameAs": [
-      "https://github.com/yazelin",
-      "https://www.youtube.com/@yazelin"
-    ]
-  }
+  "@graph": [
+    {
+      "@type": "Person", "@id": "{{ _home }}#yaze",
+      "name": "林亞澤", "alternateName": ["Yaze", "Yaze Lin", "yazelin", "亞澤"],
+      "url": "{{ _home }}", "image": "https://avatars.githubusercontent.com/u/6235553?s=460",
+      "jobTitle": "工業自動化與 AI 應用開發者",
+      "description": "做了十幾年工業自動化，現在用 AI 做軟體、視覺小說，也養了 AI VTuber 格莉奇。",
+      "worksFor": { "@type": "Organization", "name": "擎添工業" },
+      "knowsAbout": ["工業自動化", "機器人", "AI 應用", "AI VTuber", "視覺小說", "Claude Code"],
+      "sameAs": ["https://github.com/yazelin", "https://www.youtube.com/@yazelin", "https://www.facebook.com/yaze.lin.gm", "https://buymeacoffee.com/yazelin"]
+    },
+    {
+      "@type": "WebSite", "@id": "{{ _home }}#website", "url": "{{ _home }}",
+      "name": "林亞澤 Yaze", "alternateName": ["Yaze", "yazelin.github.io"], "inLanguage": "zh-Hant-TW", "publisher": { "@id": "{{ _home }}#yaze" }
+    }
+    {%- if page.layout == "post" %},
+    {
+      "@type": "BlogPosting", "@id": "{{ _url }}#article", "mainEntityOfPage": "{{ _url }}",
+      "headline": {{ page.title | strip_html | truncate: 110 | jsonify }}, "description": {{ _desc | jsonify }},
+      "image": {{ og_image_url | jsonify }}, "datePublished": "{{ page.date | date_to_xmlschema }}", "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+      "inLanguage": "zh-Hant-TW", "keywords": {{ page.tags | join: ", " | jsonify }},
+      "author": { "@id": "{{ _home }}#yaze" }, "publisher": { "@id": "{{ _home }}#yaze" }, "isPartOf": { "@id": "{{ _home }}#website" }
+    }
+    {%- elsif page.layout == "event" and page.event_date and page.sitemap != false %},
+    {
+      "@type": "Event", "@id": "{{ _url }}#event", "url": "{{ _url }}",
+      "name": {{ page.title | strip_html | jsonify }}, "description": {{ _desc | jsonify }}, "image": {{ og_image_url | jsonify }},
+      "startDate": "{{ page.event_date }}T{% if page.event_datetime contains "21:00" %}21{% else %}20{% endif %}:00:00+08:00", "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+      "location": { "@type": "VirtualLocation", "url": "{{ _url }}" },
+      "isAccessibleForFree": true, "organizer": { "@id": "{{ _home }}#yaze" }
+    }
+    {%- elsif page.layout == "character" %},
+    {
+      "@type": "ProfilePage", "@id": "{{ _url }}#page", "url": "{{ _url }}", "inLanguage": "zh-Hant-TW",
+      "mainEntity": {
+        "@type": "Person", "@id": "{{ _url }}#character", "name": {{ page.title | jsonify }}, "alternateName": {{ page.name_en | default: page.title | jsonify }},
+        "additionalType": "https://www.wikidata.org/wiki/Q95074",
+        "description": {{ _desc | jsonify }}, "image": {{ page.image | absolute_url | jsonify }}, "url": "{{ _url }}"
+        {%- if page.same_as %}, "sameAs": {{ page.same_as | jsonify }}{% endif %}
+      },
+      "author": { "@id": "{{ _home }}#yaze" }
+    }
+    {%- elsif page.url == "/about/" %},
+    { "@type": "ProfilePage", "url": "{{ _url }}", "mainEntity": { "@id": "{{ _home }}#yaze" } }
+    {%- endif %}
+    {%- assign _sec = "" -%}
+    {%- if page.layout == "post" -%}{%- assign _sec = "文章" -%}{%- assign _sec_url = "/blog/" -%}
+    {%- elsif page.layout == "event" -%}{%- assign _sec = "活動" -%}{%- assign _sec_url = "/events/" -%}
+    {%- elsif page.layout == "character" -%}{%- assign _sec = "角色" -%}{%- assign _sec_url = "/characters/" -%}{%- endif -%}
+    {%- if _sec != "" %},
+    {
+      "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "林亞澤 Yaze", "item": "{{ _home }}" },
+        { "@type": "ListItem", "position": 2, "name": "{{ _sec }}", "item": "{{ _sec_url | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | strip_html | jsonify }} }
+      ]
+    }
+    {%- endif %}
+  ]
 }
 </script>

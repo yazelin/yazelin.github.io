@@ -1,0 +1,22 @@
+name: 更新首頁動態
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: now
+jobs:
+  now:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/now.py
+      - name: 有變才提交
+        run: |
+          git diff --quiet -- _data/now.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "now: 更新首頁動態" -- _data/now.json
+          git pull --rebase
+          git push

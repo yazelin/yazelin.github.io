@@ -37,9 +37,12 @@
   `node scripts/check-stream.mjs`(字幕不交錯、直接玩回來骨架不糊)。兩支都要先在本機跑起站。
 - 作品資料只有一份:`_data/works.json`(標題、網址、截圖、說明、怎麼做的、同系列、動手天數徽章、
   格莉奇的那句台詞)。直播台與下方「作品回放」都吃它,新增作品改這裡就好。徽章只在文案有寫明確天數時才有。
-- 格莉奇本人是 glitch-2d 的活體骨架,抄在 `assets/glitch2d/`(來源 ai-brain-site 的 `glitch2d/`
-  與 `images/glitch2d/`,再上游是 yazelin/glitch-2d)。本站版 `pet.js` 多了 `follow` 選項與 `look(x, y)`,畫布尺寸改用 clientWidth(不受 CSS 縮放影響,否則縮到角落再放大會變馬賽克)
-  讓視線跟游標。骨架載不起來會留著靜態立繪。上游更新時手動重抄,rig.json 的貼圖路徑改成 `img/`。
+- 格莉奇本人直接載 `/ai-brain-site/live/lab-pet.js`(她直播用的同一套,同網域),本站不放副本,那邊換裝或加表情這裡會跟著變。
+  自我介紹的文字(`persona.json` 的 `siteIntro`)與配音(`audio/intro-glitch.mp3`)也是讀那邊現在的版本。
+  載不起來或使用者關掉動畫時,顯示靜態圖 `images/characters/glitch-bust.webp`。本機看要把 ai-brain-site 掛在同一個伺服器的 `/ai-brain-site/`。
+- 首頁「他們今天在做什麼」讀 `_data/now.json`,由 `scripts/now.py` 產生,`.github/workflows/now.yml` 每六小時跑一次;
+  某一格抓不到就保留上次的值。週三直播那格讀 `events/` 的 `event_date`。
+- 搜尋用的標題與結構化資料:頁面 front matter 可寫 `seo_title`(整句標題);`_includes/head-custom.html` 依版型輸出人物、文章、活動、角色資料。
 - 格莉奇的台詞照 ai-brain-site `persona.json` 的設定寫,事實只能改寫站上已核可的文案。
   色票寫在 `site.css` 開頭(她的薄荷 #7cf3c0、霓虹紫 #b78bff 只當點綴),有深色模式;
   導覽列右上角可切「跟隨系統／亮色／深色」,存在 localStorage 的 `wed_theme`,與 /vote/ 共用。

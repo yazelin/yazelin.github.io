@@ -758,3 +758,93 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
 
 /* 活動頁:這場的直播記錄入口 */
 .event-replay { margin: 1.75rem 0; padding: .9rem 1.1rem; border-left: 3px solid var(--carbon); background: var(--accent-weak); border-radius: 0 8px 8px 0; }
+
+/* ==========================================================================
+   首屏:格莉奇的房間(2026-12)
+   房間與人都是 1280x720 的同一個座標,兩層用同樣的大小與對齊,她才會坐在直播時的位置
+   ========================================================================== */
+.stage { background: var(--studio); }
+.room { position: absolute; right: 0; bottom: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% 100%; z-index: 0; }
+.stage::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, rgb(10 8 20 / .9) 0%, rgb(10 8 20 / .72) 38%, transparent 66%), linear-gradient(0deg, rgb(10 8 20 / .75) 0%, transparent 28%); }
+.stage > .board, .stage > .share { z-index: 2; }
+.host { right: 0; bottom: 0; height: max(100cqh, 56.25cqw); aspect-ratio: 16 / 9; }
+.host::after { display: none; }
+.host-still { inset: auto; left: 59.77%; top: 19.44%; width: 40.23%; height: 80.56%; }
+.hz-latin { width: .8em; margin: 0 -.1em 0 0; }
+.hz-latin + .hz-latin { margin: 0 -.16em 0 -.2em; }
+.hz-latin .sk { stroke-width: 92; }
+.board { top: 13%; height: 36%; }
+.board-title .w1 { opacity: 1; }
+.hero-ask { top: 53%; max-width: min(54%, 46rem); gap: 1.5rem; }
+@media (min-width: 1001px) { .stream.chat-open .hero-lead { display: none; } }
+@media (min-width: 701px) and (max-width: 1000px) {
+  .stage { height: auto; aspect-ratio: 4 / 3; }
+  .hero-ask { position: static; max-width: none; padding: 1.4rem var(--gut); }
+}
+.hero-lead { margin: 0; max-width: 34em; color: #f1eefb; font-size: clamp(1rem, 1.25vw, 1.15rem); line-height: 1.85; text-shadow: 0 1px 6px rgb(10 8 20 / .9); }
+.pip-body { border-color: var(--purple); }
+.pip-body::before { content: none; }
+.pip .host { inset: auto; left: 50%; top: -24%; width: 260%; height: auto; aspect-ratio: 16 / 9; transform: translateX(-80%); }
+
+/* 他們今天在做什麼 */
+.now { --acc: var(--purple); background: light-dark(#efeaf9, #120e1f); }
+.now-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.25rem; }
+.now-card { position: relative; isolation: isolate; overflow: hidden; border-radius: 20px; background: #1d1733; color: #f6f3ff; min-height: 21rem; display: flex; }
+.now-card h3 { margin: 0; font-family: var(--serif); font-weight: 900; font-size: 1.9rem; line-height: 1.2; }
+.now-card h3 a { color: inherit; text-decoration: none; }
+.now-card h3 a:hover, .now-latest:hover b { color: var(--acc); }
+.now-text { align-self: flex-end; padding: 1.6rem 1.7rem; width: 100%; }
+.now-job { margin: .35rem 0 1.1rem; color: #d6cfea; line-height: 1.7; }
+.now-latest { display: block; padding: .7rem 0 0 .9rem; border-left: 3px solid var(--acc); padding: .1rem 0 .1rem .9rem; color: #fff; text-decoration: none; line-height: 1.55; }
+.now-latest span { display: block; font-size: .85rem; color: var(--acc); }
+.now-links { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; margin: 1.1rem 0 0; }
+.now-links a { color: #fff; font-weight: 700; font-size: .95rem; text-underline-offset: .25em; }
+.now-links .now-go { background: var(--acc); color: #171226; text-decoration: none; border-radius: 999px; padding: .45rem 1.1rem; }
+.now-links .now-go:hover { filter: brightness(1.08); }
+.now-glitch { grid-column: span 7; min-height: 33rem; overflow: visible; background: linear-gradient(120deg, #4a3591, #2a1f57 60%, #1d3d5e); }
+.now-body { position: absolute; left: 1.5rem; bottom: 0; height: calc(100% + 3.5rem); width: auto; }
+.now-glitch .now-text { margin-left: auto; width: 60%; padding-left: 0; }
+.now-short { position: absolute; right: 1.7rem; top: 1.7rem; width: 9.5rem; aspect-ratio: 9 / 14; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px -12px rgb(0 0 0 / .7); }
+.now-short img { width: 100%; height: 100%; object-fit: cover; }
+.now-yori, .now-mori, .now-larch, .now-wed { flex-direction: column; }
+.now-yori { grid-column: span 5; background: #3a2c18; }
+.now-pic { flex: 1; min-height: 0; position: relative; }
+.now-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.now-card > .now-pic + .now-text { flex: none; align-self: stretch; }
+.now-mori, .now-larch, .now-wed { grid-column: span 4; }
+.now-mori .now-pic, .now-larch .now-pic, .now-wed .now-pic { flex: none; aspect-ratio: 16 / 9; }
+.now-mori .now-pic img { object-position: 50% 18%; }
+.now-mori { background: #22331d; }
+.now-larch { background: #14332d; }
+.now-wed { background: #2b4a78; }
+.now .sec-head { margin-bottom: 5rem; }
+.now-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.4rem; margin-top: 1.25rem; padding: 1.4rem 1.7rem; border-radius: 20px; background: #06c755; color: #0b1f12; text-decoration: none; }
+.now-line b { font-size: 1.3rem; }
+.now-line:hover { filter: brightness(1.05); }
+
+@media (max-width: 1000px) {
+  .now-glitch, .now-yori { grid-column: 1 / -1; }
+  .now-yori { min-height: 34rem; }
+  .now-mori, .now-larch { grid-column: span 6; }
+  .now-wed { grid-column: 1 / -1; min-height: 0; }
+}
+@media (max-width: 700px) {
+  .stage { aspect-ratio: 4 / 5; }
+  .host { height: 74cqh; right: -5cqw; }
+  .stage::before { background: linear-gradient(180deg, rgb(10 8 20 / .85) 0%, rgb(10 8 20 / .3) 45%, transparent 60%), linear-gradient(0deg, rgb(10 8 20 / .8) 0%, transparent 30%); }
+  .board { top: 10%; height: 25%; }
+  .hero-ask { max-width: none; }
+  .now-mori, .now-larch { grid-column: 1 / -1; min-height: 0; }
+  .now .sec-head { margin-bottom: 1.8rem; }
+  .caption { right: 52%; }
+  .pip { left: auto; right: 10px; flex-direction: row-reverse; }
+  .now-glitch { min-height: 0; flex-direction: column; overflow: hidden; }
+  .now-body { position: static; height: 26rem; align-self: flex-start; margin: 1.2rem 0 0 .6rem; }
+  .now-glitch .now-text { width: auto; margin: 0; padding: 1.4rem; background: rgb(20 14 40 / .75); }
+  .now-short { width: 8rem; right: 1.2rem; top: 1.2rem; }
+  .now-yori { min-height: 30rem; }
+}
+
+.footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; margin: 1rem 0; font-size: .92rem; }
+.footer-nav a { color: inherit; }

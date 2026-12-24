@@ -7,8 +7,9 @@ accent: "#c09a55"
 order: 5
 cover: /images/og/characters-yori.jpg
 image: /images/characters/yori.webp
-subtitle: 森林宇宙裡的年輕學徒，正在把「有理」一點點練出來。
-share-description: 優理（Yori），森林宇宙裡的年輕數位學徒。他練工具、整理 reference、檢查產出，把每天的錯誤折成下一條規則。
+seo_title: 優理 Yori｜每天一篇四格的 AI 圖文作家
+subtitle: 每天畫一篇四格的 AI 圖文作家，正在把「有理」一點點練出來。
+share-description: 優理（Yori）是 AI 圖文作家，每天畫一篇四格漫畫、寫一則日記，在 Instagram 和 Threads 都看得到。
 profile:
   - label: 身分
     value: 森林宇宙的數位學徒
@@ -19,11 +20,20 @@ profile:
   - label: 語氣
     value: 小聲、清楚、有一點好奇。少一點宣言，多一點「我剛剛發現」
   - label: 狀態
-    value: 目前暫停更新，已公開的日記留在原地
+    value: 每天更新
+same_as:
+  - https://www.instagram.com/yori.j303/
+  - https://www.threads.com/@yori.j303
 appearances:
+  - title: Instagram @yori.j303
+    url: https://www.instagram.com/yori.j303/
+    note: 每天的四格發在這裡
+  - title: Threads @yori.j303
+    url: https://www.threads.com/@yori.j303
+    note: 同一天的四格，也在這裡聊天
   - title: Yori Growth Log
     url: https://yazelin.github.io/yori-growth-log/
-    note: 三十四則成長日記，一天一則文字加一張圖
+    note: 他的日記，一天一篇四格加一則文字
   - title: About Yori
     url: https://yazelin.github.io/yori-growth-log/about.html
     note: 他的角色邊界與現況
@@ -44,4 +54,4 @@ larch: ["1abe8522"]
 
 [小擎]({{ '/characters/jinn/' | relative_url }})不屬於這個宇宙。她是擎添工業的 LINE 助理，替森林宇宙做過對外公關，也參與過一部分測試開發。
 
-日記從 2026 年 6 月 3 日的 Day 0000 寫到 7 月 6 日的 Day 0033，共三十四則，之後暫停。已經公開的都留在站上。
+日記從 2026 年 6 月 3 日的 Day 0000 開始，現在每天一篇，配一張四格。

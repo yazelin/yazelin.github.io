@@ -1,7 +1,7 @@
 # 網站基本資訊
-title: Yaze
-author: Yaze
-description: Software Developer from Taiwan
+title: 林亞澤 Yaze
+author: 林亞澤 Yaze
+description: 林亞澤做了十幾年工業自動化，現在和 AI 一起做軟體、視覺小說，也養了 AI VTuber 格莉奇。
 
 # 分享卡預設圖(頁面可用 front matter 的 cover 覆蓋);由 scripts/make_og.py 產生
 og_image: /images/og-default.png
@@ -46,23 +46,25 @@ paginate_path: "/blog/page:num/"
 
 # 導航列
 navbar:
-  - title: Blog
-    url: /blog/
-  - title: About
-    url: /about/
-  - title: Portfolio
-    url: /portfolio/
-  - title: Larch
-    url: /larch/
-  - title: Characters
+  - title: 角色
     url: /characters/
-  - title: Events
+  - title: 直播
     url: /events/
-  - title: Live
-    url: /live/        # 轉址頁 → site.live_url;導覽列用英文跟其他項一致,頁面裡叫「直播記錄」
-  - title: Services
+  - title: Larch 作品
+    url: /larch/
+  - title: 作品集
+    url: /portfolio/
+  - title: 文章
+    url: /blog/
+  - title: 關於我
+    url: /about/
+# 頁尾才放的頁面
+footnav:
+  - title: 直播記錄
+    url: /live/        # 轉址頁 → site.live_url
+  - title: AI 服務
     url: /services/
-  - title: Tags
+  - title: 標籤
     url: /tags/
 
 # 預設值設定 - 讓所有文章都啟用評論
@@ -72,6 +74,15 @@ defaults:
       type: "posts"
     values:
       comments: true
+  # 轉址頁與驗證檔不進網站地圖
+  - scope: { path: "vote" }
+    values: { sitemap: false }
+  - scope: { path: "live" }
+    values: { sitemap: false }
+  - scope: { path: "line" }
+    values: { sitemap: false }
+  - scope: { path: "google3e566334150c2f0b.html" }
+    values: { sitemap: false }
 
 # 評論系統 (Beautiful Jekyll 格式)
 giscus:
