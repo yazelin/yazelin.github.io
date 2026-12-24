@@ -2,11 +2,9 @@
 
 ## 新上架、還沒寫的 Larch 作品
 
-- [格莉奇的搬家日](https://larch.ink/play/market/0d66b386-e13b-4a2c-afe0-b3afcfe269cc)（2026-12-14）
 
 ## 動得多、還沒寫的 repo
 
-- [mycelium](https://github.com/yazelin/mycelium)：88 筆提交。給 AI agent 的人事物關聯記憶（MCP／CLI，資料留在本機），附長篇小說設定管理 skill 與捲動敘事效果庫。零依賴、免 build。
   - 審閱頁：兩邊改得不一樣時列出原本、先寫的、後寫的；補重開、整條拿掉、選一邊的瀏覽器測試
   - 審閱與修改頁：mycelium view
   - AI 好用：查詢可以只回一行一筆、直接用名字查、連線說明、寫故事的 skill
