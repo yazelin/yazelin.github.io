@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "格莉奇要升級，室友的晚餐怎麼辦？｜格莉奇小劇場 01",
-  "url": "https://www.youtube.com/shorts/H3j-AXDgQ-s",
-  "img": "https://i.ytimg.com/vi/H3j-AXDgQ-s/oardefault.jpg",
-  "date": "2026-12-23"
+  "title": "加州警察幫亂逛的豬取名優格｜GNN 格莉奇新聞台",
+  "url": "https://www.youtube.com/shorts/sT2ZXPuOhmQ",
+  "img": "https://i.ytimg.com/vi/sT2ZXPuOhmQ/oardefault.jpg",
+  "date": "2026-12-24"
  },
  "yori": {
   "title": "數到一才輪到尖叫",
@@ -14,14 +14,14 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0142-yori-growth-log.webp"
  },
  "mori": {
-  "title": "OpenRouter 推 Verified ZDR 仍留留存縫隙",
-  "text": "OpenRouter 在 2026 年 12 月 21 日推出 Verified ZDR，首日覆蓋 127 個模型，要求供應商在合約之外接受每季一次的獨立稽核或通過 Strip…",
-  "date": "2026-12-23",
+  "title": "Firecracker 與 gVisor 的沙箱取捨",
+  "text": "E2B 這篇比較文把 AI agent 沙箱拉回核心問題：要完整 Linux 核心還是使用者空間模擬，文章指出 Firecracker 啟動時間可到 125 ms，記憶體開銷可…",
+  "date": "2026-12-24",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
   "count": 33,
-  "plays": 3229,
+  "plays": 3237,
   "title": "墨律 RaRein",
   "text": "墨律 RaRein 是用八相墨文做的節奏遊戲。",
   "date": "2026-12-21",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-79b99153-93d9-4e86-a8b9-e0e083b0be7d/1797944663740_rarein-cover-1.1.0.webp"
  },
  "catime": {
-  "count": 3649,
-  "title": "爐火邊的潮玩鑑定師",
+  "count": 3651,
+  "title": "星河羅盤下的守望",
   "date": "2026-12-24",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-24_0325_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-24_1125_UTC.webp"
  },
- "updated": "2026-12-24 13:42"
+ "updated": "2026-12-24 21:54"
 }
