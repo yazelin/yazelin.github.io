@@ -1,18 +1,8 @@
 # 還沒寫成文章的題材
 
-## 新上架、還沒寫的 Larch 作品
-
 
 ## 動得多、還沒寫的 repo
 
-  - 審閱頁：兩邊改得不一樣時列出原本、先寫的、後寫的；補重開、整條拿掉、選一邊的瀏覽器測試
-  - 審閱與修改頁：mycelium view
-  - AI 好用：查詢可以只回一行一筆、直接用名字查、連線說明、寫故事的 skill
-  - 路線查詢用現有連線的類別開唯讀連線，Node 22 不再印 SQLite 實驗警告
-  - agy 兩條額度照急迫度挑：快重置又剩很多的先用；請求可帶 alt 讓閘道在 Gemini 與 agy Claude 之間挑
-  - pace 可只套用指定 provider（例如 ["agy"]），Claude 帳號不受影響
-  - 週保留線可按天下降（thresholds.pace）：避免週初一兩天把整週額度用光
-  - 閘道加 lean 旗標：純聊天走精簡 agent 省 token
 - [larch-preview](https://github.com/yazelin/larch-preview)：19 筆提交。
   - 本機工作室 Windows 版（0.2.0） (#16)
   - 本機工作室：修好已知問題（確認視窗、視窗大小、RPG 打字掉字、無 id 專案、斷線雜訊、拖檔、同步取消）＋0.1.5 (#15)
