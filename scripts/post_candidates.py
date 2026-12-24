@@ -10,7 +10,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 DAYS = int(sys.argv[1]) if len(sys.argv) > 1 else 21
 SINCE = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
 # 每天自動提交、本來就不是單篇題材的 repo
-SKIP = {"yazelin.github.io", "yazelin", "catime", "mori-field-notes", "yori-growth-log", "larch-showcase", "ai-font-styles"}
+# model-gateway:亞澤 12-24 決定不寫
+SKIP = {"model-gateway", "yazelin.github.io", "yazelin", "catime", "mori-field-notes", "yori-growth-log", "larch-showcase", "ai-font-styles"}
 AUTO = re.compile(r"^(chore|ci|docs|test|build|data|now)\b|^Merge ", re.I)
 
 

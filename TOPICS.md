@@ -11,7 +11,6 @@
   - 審閱與修改頁：mycelium view
   - AI 好用：查詢可以只回一行一筆、直接用名字查、連線說明、寫故事的 skill
   - 路線查詢用現有連線的類別開唯讀連線，Node 22 不再印 SQLite 實驗警告
-- [model-gateway](https://github.com/yazelin/model-gateway)：79 筆提交。多帳號模型閘道：依額度挑帳號、同帳號同時只給一方、借帳號給長時間工作
   - agy 兩條額度照急迫度挑：快重置又剩很多的先用；請求可帶 alt 讓閘道在 Gemini 與 agy Claude 之間挑
   - pace 可只套用指定 provider（例如 ["agy"]），Claude 帳號不受影響
   - 週保留線可按天下降（thresholds.pace）：避免週初一兩天把整週額度用光
