@@ -3,6 +3,7 @@ layout: post
 title: Jaba LINE Bot - 讓點餐對話進入 LINE
 categories: [LINE Bot]
 tags: [專案, Python, Flask, LINE Bot, API, Claude Code, SDD]
+share-description: "把呷爸訂便當系統接進 LINE，不用開瀏覽器，直接在對話裡跟 AI 點餐。"
 ---
 
 ![Jaba LINE Bot - 讓點餐對話進入 LINE](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2025-12-09-jaba-line-bot.png)

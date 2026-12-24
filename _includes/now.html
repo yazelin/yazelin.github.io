@@ -17,7 +17,7 @@
 
   <div class="now-grid">
     <article class="now-card now-glitch" style="--acc: #b79bff">
-      <img class="now-body" src="{{ '/images/characters/glitch-full.webp' | relative_url }}" alt="格莉奇全身，揮手" loading="lazy" width="581" height="1400">
+      <img class="now-body" src="{{ '/images/characters/glitch-full.webp' | relative_url }}" srcset="{{ '/images/characters/glitch-full-400.webp' | relative_url }} 400w, {{ '/images/characters/glitch-full.webp' | relative_url }} 581w" sizes="220px" alt="格莉奇全身，揮手" loading="lazy" width="581" height="1400">
       <div class="now-text">
         <h3><a href="{{ '/characters/glitch/' | relative_url }}">格莉奇</a></h3>
         <p class="now-job">AI VTuber。開直播自己玩遊戲、出 Shorts，也在 LINE 社群跟大家聊天。</p>
@@ -43,7 +43,7 @@
 
     {% if n.mori %}
     <article class="now-card now-mori" style="--acc: #9ccb74">
-      <a class="now-pic" href="{{ '/characters/mori/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/characters/mori.webp' | relative_url }}" alt="" loading="lazy"></a>
+      <a class="now-pic" href="{{ '/characters/mori/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/characters/mori-480.webp' | relative_url }}" width="480" height="640" alt="" loading="lazy"></a>
       <div class="now-text">
         <h3><a href="{{ '/characters/mori/' | relative_url }}">Mori</a></h3>
         <p class="now-job">森林裡的精靈。每天讀技術新聞，寫一則筆記。</p>

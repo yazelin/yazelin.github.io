@@ -3,6 +3,7 @@ layout: post
 title: 擎添工業官方網站
 categories: [Projects]
 tags: [專案, Python, FastAPI, Web, Robot, AGV, AI, Claude Code, SDD]
+share-description: "擎添工業官方網站：1984 年創立的工業自動化公司，八大核心業務與網站內容介紹。"
 ---
 
 <img src="https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/images-ching-tech-CTLogo.svg" alt="CTLogo" width="32" height="32"> [擎添工業官方網站](https://github.com/yazelin/ching-tech-website) - 打造工業 4.0 智慧工廠的堅實夥伴

@@ -6,10 +6,18 @@
   {%- comment -%} 搜尋結果看到的標題:頁面可用 seo_title 整句自訂,其他頁一律「頁名｜林亞澤 Yaze」 {%- endcomment -%}
   {%- capture _title -%}{%- if page.seo_title -%}{{ page.seo_title }}{%- elsif page.title -%}{{ page.title | strip_html }}{% if paginator and paginator.page > 1 %}（第 {{ paginator.page }} 頁）{% endif %}｜{{ site.title }}{%- else -%}{{ site.title }}{%- endif -%}{%- endcapture -%}
   <title>{{ _title }}</title>
-  <meta name="description" content="{{ page.share-description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | truncate: 150 }}">
+  {%- comment -%} 描述:自訂 → 副標 → description → 內文開頭(跳過空白與「前置知識」) → 站台描述;分頁加頁碼 {%- endcomment -%}
+  {%- assign _md = page.share-description | default: page.subtitle | default: page.description -%}
+  {%- if _md == nil and page.layout == "post" -%}
+    {%- assign _md = page.excerpt | strip_html | strip_newlines | strip -%}
+    {%- if _md == "" or _md contains "前置知識" -%}{%- assign _md = nil -%}{%- endif -%}
+  {%- endif -%}
+  {%- assign _md = _md | default: site.description | strip_html | normalize_whitespace | truncate: 150 -%}
+  {%- if paginator and paginator.page > 1 -%}{%- assign _md = _md | append: "（第 " | append: paginator.page | append: " 頁）" -%}{%- endif %}
+  <meta name="description" content="{{ _md | escape_once }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ page.seo_title | default: page.title | default: site.title }}">
-  <meta property="og:description" content="{{ page.share-description | default: page.subtitle | default: site.description | strip_html | truncate: 150 }}">
+  <meta property="og:description" content="{{ _md | escape_once }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   {%- comment -%}
@@ -40,7 +48,7 @@
   {% if page.layout == "post" %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.seo_title | default: page.title | default: site.title }}">
-  <meta name="twitter:description" content="{{ page.share-description | default: page.subtitle | default: site.description | strip_html | truncate: 150 }}">
+  <meta name="twitter:description" content="{{ _md | escape_once }}">
   <meta name="twitter:image" content="{{ og_image_url }}">
   <link rel="icon" href="https://avatars1.githubusercontent.com/u/6235553?s=460&v=4">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
@@ -48,8 +56,8 @@
   <script>try{var t=localStorage.getItem('wed_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- 中文字型的 CSS 有上百個 unicode-range 區段,用 print 技巧非阻塞載入;沒載到前用系統字 -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Serif:wght@700;900&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap" media="print" onload="this.media='all'">
+  <!-- 中文字型的 CSS 有上百個 unicode-range 區段,等頁面載完再抓,不跟首屏的圖搶頻寬;沒載到前用系統字 -->
+  <script>addEventListener('load',function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Serif:wght@700;900&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap';document.head.append(l)})</script>
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Serif:wght@700;900&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap"></noscript>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {% include head-custom.html %}

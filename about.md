@@ -5,6 +5,7 @@ permalink: /about/
 hero_en: About
 hero_title: 關於我
 collab: glitch
+description: 林亞澤（Yaze）是誰：做了十幾年工業自動化，現在和 AI 一起做軟體、視覺小說與 AI 角色。
 ---
 
 ## Hi, I'm Yaze

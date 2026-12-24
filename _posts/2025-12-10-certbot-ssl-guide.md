@@ -3,6 +3,7 @@ layout: post
 title: Certbot SSL 憑證完整教學 - Let's Encrypt 免費 HTTPS
 categories: [DevOps]
 tags: [教學, SSL, HTTPS, Certbot, Let's Encrypt, Nginx, Docker, 資安]
+share-description: "在 Ubuntu 和 Docker Nginx 環境用 Certbot 申請 Let's Encrypt 免費憑證，並設定自動更新。"
 ---
 
 ![Certbot SSL 憑證完整教學 - Let's Encrypt 免費 HTTPS](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2025-12-10-certbot-ssl-guide.png)

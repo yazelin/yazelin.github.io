@@ -3,6 +3,7 @@ layout: post
 title: LINE Bot 開發入門 - 以呷爸點餐系統為例
 categories: [LINE Bot]
 tags: [教學, LINE Bot, Python, Flask, Messaging API, Webhook]
+share-description: "以呷爸點餐系統為例，從 Webhook、Channel Secret 到回覆訊息，一步步做出 LINE Bot。"
 ---
 
 ![LINE Bot 開發入門 - 以呷爸點餐系統為例](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2025-12-09-line-bot-guide.png)

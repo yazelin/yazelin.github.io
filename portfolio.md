@@ -6,6 +6,7 @@ hero_en: Portfolio
 hero_title: 作品集
 collab: blackhole
 works_wall: true
+description: 林亞澤做過的作品：Larch 視覺小說、AI VTuber 格莉奇、行銷小工具、桌面程式與網頁遊戲，大多打開就能用。
 ---
 
 ## AI 主力時代：一個人維護 30+ 個專案 (2026)

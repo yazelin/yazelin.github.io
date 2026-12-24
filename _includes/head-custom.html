@@ -1,6 +1,6 @@
 <!-- 給搜尋引擎與 AI 的結構化資料:每頁都有「人」與「網站」,再依頁面種類加文章、活動、角色。 -->
 {%- assign _home = site.url | append: "/" -%}
-{%- capture _desc -%}{{ page.share-description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 200 }}{%- endcapture -%}
+{%- assign _desc = _md -%}
 {%- assign _url = page.url | absolute_url -%}
 <script type="application/ld+json">
 {

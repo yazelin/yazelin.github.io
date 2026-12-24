@@ -865,3 +865,9 @@ main div[style*="aspect-ratio"] > iframe[src*="youtube"] { height: 100%; }
 main :is(iframe, video, img, svg, canvas):not(.stage *) { max-width: 100%; }
 /* 長網址、長檔名在手機上要能斷行 */
 main :is(p, li, td, blockquote, h1, h2, h3, a, strong) { overflow-wrap: anywhere; }
+
+/* 文末的上一篇、下一篇 */
+.post-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem 2rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.post-nav a { text-decoration: none; line-height: 1.55; overflow-wrap: anywhere; }
+.post-nav a:hover { text-decoration: underline; }
+.post-nav span { display: block; font-size: .85rem; color: var(--ink-2); }

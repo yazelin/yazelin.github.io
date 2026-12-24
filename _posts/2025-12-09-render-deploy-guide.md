@@ -3,6 +3,7 @@ layout: post
 title: Render 免費部署教學 - 以 LINE Bot 為例
 categories: [DevOps]
 tags: [教學, 部署, Render, Python, Flask, LINE Bot, PaaS]
+share-description: "以 LINE Bot 為例，把程式部署到 Render 免費方案，拿到公開的 HTTPS 網址。"
 ---
 
 ![Render 免費部署教學 - 以 LINE Bot 為例](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/2025-12-09-render-deploy-guide.png)

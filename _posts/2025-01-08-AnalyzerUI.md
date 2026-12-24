@@ -3,6 +3,7 @@ layout: post
 title: AnalyzerUI
 categories: [Projects]
 tags: [產品, C#]
+share-description: "AnalyzerUI 是氣體檢測儀器的設定與資料採集記錄軟體，這裡有安裝檔、操作手冊與更新紀錄。"
 ---
 ![AnalyzerUI](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/Release-AnalyzerUI-AnalyzerUI-Icon-32.png) AnalyzerUI 是由![CTLogo](https://github.com/yazelin/yazelin.github.io/releases/download/blog-images/Release-AnalyzerUI-CTLogo-32.png) [Ching-Tech](https://ching-tech.com/)開發的氣體檢測儀器設定及資料採集記錄軟體
 
