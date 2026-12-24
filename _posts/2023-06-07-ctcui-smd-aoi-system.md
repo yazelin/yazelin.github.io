@@ -757,4 +757,4 @@ CTCUI SMD 全自動智慧檢測系統展示了 **WiseTechVision** 在品質檢�
 - **系統開發**：Yaze Lin
 - **系統整合**：卓智機器人 Wise Tech Robot
 - **開發時程**：2022.11 - 2023.06
-- **專案連結**：[GitHub - CTCUI](https://github.com/yazelin/CTCUI)（Private）
+- **專案連結**：CTCUI（原始碼未公開）

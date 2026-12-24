@@ -20,7 +20,7 @@ Codespace 本質上就是一台雲端 VM（Ubuntu + devcontainer），是 GitHub
 
 AI 引擎的部分，這次換成 OpenAI 的 **Codex CLI**，而不是之前用的 Copilot SDK 或 Copilot CLI。Codex CLI 有 `full-auto` 模式，可以讓 AI 自動批准所有工具呼叫，適合自動化場景。結合 Codespace 的完整開發環境（git、gh CLI、Node.js 都有），看看這條路行不行。
 
-結果就是 [tg-codex-bot](https://github.com/yazelin/tg-codex-bot)。
+結果就是 tg-codex-bot。
 
 ---
 
@@ -182,4 +182,4 @@ Codex CLI 的 full-auto 模式在自動化場景確實好用，App Factory 的�
 
 ## Repo
 
-- [github.com/yazelin/tg-codex-bot](https://github.com/yazelin/tg-codex-bot)
+- tg-codex-bot（原始碼目前未公開）

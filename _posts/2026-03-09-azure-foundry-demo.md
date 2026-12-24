@@ -291,4 +291,4 @@ python telegram_bot.py
 
 ## Repo
 
-- [azure-foundry-demo](https://github.com/yazelin/azure-foundry-demo)
+- azure-foundry-demo（原始碼目前未公開）

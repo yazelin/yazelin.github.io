@@ -16,7 +16,7 @@ author: Yaze Lin
 
 之前的 [telegram-copilot-bot]({% post_url 2026-03-05-telegram-copilot-bot-no-ghaw %}) 也是跑在 GitHub Actions 上，用 Copilot CLI 處理 AI 邏輯。這次想試不同的路線——**改用 Copilot SDK（Python in-process）取代 CLI**，搭配 Azure AI Foundry 的 BYOK 模式，看看能不能在效能和控制粒度上更進一步。
 
-結果就是 [byok-tg-runner](https://github.com/yazelin/byok-tg-runner) 和 [byok-tg-main](https://github.com/yazelin/byok-tg-main) 這兩個 repo。先講結論：**技術上完全可行，但使用方式踩在 GitHub Actions 的 ToS 邊界上，有風險**。這篇是實驗紀錄，不是教學，不建議照搬到正式環境。
+結果就是 [byok-tg-runner](https://github.com/yazelin/byok-tg-runner) 和 byok-tg-main 這兩個 repo。先講結論：**技術上完全可行，但使用方式踩在 GitHub Actions 的 ToS 邊界上，有風險**。這篇是實驗紀錄，不是教學，不建議照搬到正式環境。
 
 ---
 
@@ -196,4 +196,4 @@ byok-tg-runner 相比 telegram-copilot-bot 的主要差異：
 ## Repo
 
 - **公開 repo**：[github.com/yazelin/byok-tg-runner](https://github.com/yazelin/byok-tg-runner)
-- **私有 repo**：[github.com/yazelin/byok-tg-main](https://github.com/yazelin/byok-tg-main)
+- **私有 repo**：byok-tg-main

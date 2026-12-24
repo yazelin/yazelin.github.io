@@ -871,3 +871,32 @@ main :is(p, li, td, blockquote, h1, h2, h3, a, strong) { overflow-wrap: anywhere
 .post-nav a { text-decoration: none; line-height: 1.55; overflow-wrap: anywhere; }
 .post-nav a:hover { text-decoration: underline; }
 .post-nav span { display: block; font-size: .85rem; color: var(--ink-2); }
+
+/* 主題入口頁 */
+.topic h2 { font-size: 1.5rem; margin: 2.75rem 0 1rem; }
+.topic h3 { font-family: var(--num); font-size: 1.3rem; margin: 1.75rem 0 .5rem; color: var(--ink-2); }
+.topic-picks { padding-left: 1.4rem; }
+.topic-picks li + li { margin-top: 1rem; }
+.topic-picks a { font-weight: 700; }
+.topic-picks p { margin: .2rem 0 0; color: var(--ink-2); font-size: .95rem; }
+.topic-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.5rem; }
+.topic-list ul { list-style: none; padding: 0; margin: 0; }
+.topic-list li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); padding: .45rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.topic-list time { font-family: var(--num); color: var(--ink-2); }
+.topic-nav ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; }
+.topic-nav li + li { margin-top: 0; }
+.topic-nav a { display: block; text-decoration: none; border: 1px solid var(--rule); border-radius: 3px; padding: .3em .8em; font-size: .92rem; }
+.topic-nav a:hover { border-color: var(--carbon); color: var(--carbon); }
+.post-topics { margin: 1.5rem 0; }
+.post-topics h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
+.post-topics a { display: block; width: fit-content; }
+.post-topics + .post-tags { margin-top: 1rem; }
+@media (min-width: 1200px) {
+  .topic { display: grid; grid-template-columns: minmax(0, var(--maxw)) minmax(0, 18rem); column-gap: 5rem; align-items: start; }
+  .topic > .topic-nav { position: sticky; top: 6rem; }
+  .topic > .topic-nav ul { display: block; }
+  .topic > .topic-nav li + li { margin-top: .5rem; }
+}
+.blog-rail .topic-nav li { display: block; counter-increment: none; padding: 0; border: 0; }
+.blog-rail .topic-nav li::before { content: none; }
+.blog-rail .topic-nav { margin-top: 2rem; }

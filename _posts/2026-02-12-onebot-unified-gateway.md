@@ -16,7 +16,7 @@ author: Yaze Lin
 
 我想要一個東西：**一個閘道收所有訊息，一個 agent 處理所有對話，底層 AI 隨時可以換**。
 
-所以有了 [onebot](https://github.com/yazelin/onebot)。
+所以有了 onebot。
 
 ---
 
@@ -145,4 +145,4 @@ ACP 是一個統一的 agent 協定 — Claude、Gemini、Copilot 都支援（�
 ---
 
 *— Yaze Lin, 2026-02-12*
-*GitHub: [github.com/yazelin/onebot](https://github.com/yazelin/onebot)*
+*原始碼目前未公開*

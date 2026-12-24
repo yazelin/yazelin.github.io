@@ -1,0 +1,6 @@
+{% comment %} 主題入口:topics/ 底下每一頁自動列出 {% endcomment %}
+{% assign tps = site.pages | where: "layout", "topic" | sort: "order" %}
+<nav class="topic-nav" aria-label="文章主題">
+  <h2>{{ include.title | default: "依主題讀" }}</h2>
+  <ul>{% for t in tps %}{% if t.url != page.url %}<li><a href="{{ t.url | relative_url }}">{{ t.title }}</a></li>{% endif %}{% endfor %}</ul>
+</nav>

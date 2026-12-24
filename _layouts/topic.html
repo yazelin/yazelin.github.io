@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% comment %}
+  主題入口頁:把同一題的文章收在一起。加一頁 = 複製 topics/ 底下任一頁改 front matter。
+    topic_tags  有其中一個標籤的文章就會列進來
+    picks       先讀這幾篇,照順序,填 _posts 的檔名(不含 .md)
+    links       站內相關頁,list of {label, url}
+    skip        不列的文章網址片段
+{% endcomment %}
+{% include page-hero.html en=page.hero_en title=page.title lead=page.subtitle collab=page.collab %}
+<div class="container container-wide topic">
+  <div class="topic-main">
+  <h2>先讀這幾篇</h2>
+  <ol class="topic-picks">
+    {% for k in page.picks %}{% assign kp = k | prepend: "_posts/" | append: ".md" %}{% assign p = site.posts | where: "path", kp | first %}{% if p %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% assign d = p.subtitle | default: p.share-description | default: p.description %}{% if d %}<p>{{ d | strip_html | truncate: 90 }}</p>{% endif %}</li>{% endif %}{% endfor %}
+  </ol>
+  {% if page.links %}<p class="topic-links">{% for l in page.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+  {% assign y = "" %}{% assign n = 0 %}
+  {% capture list %}{% for p in site.posts %}{% assign hit = p.tags | where_exp: "t", "page.topic_tags contains t" %}{% if hit.size > 0 %}{% assign skip = false %}{% for s in page.skip %}{% if p.url contains s %}{% assign skip = true %}{% endif %}{% endfor %}{% unless skip %}{% assign n = n | plus: 1 %}{% assign py = p.date | date: "%Y" %}{% if py != y %}{% if y != "" %}</ul>{% endif %}<h3>{{ py }}</h3><ul>{% assign y = py %}{% endif %}
+    <li><time datetime="{{ p.date | date: "%Y-%m-%d" }}">{{ p.date | date: "%m.%d" }}</time><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endunless %}{% endif %}{% endfor %}{% if y != "" %}</ul>{% endif %}{% endcapture %}
+  <h2>全部 {{ n }} 篇</h2>
+  <div class="topic-list">{{ list }}</div>
+  </div>
+  {% include topic-nav.html title="其他主題" %}
+</div>

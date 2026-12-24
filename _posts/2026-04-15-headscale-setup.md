@@ -690,7 +690,7 @@ Headscale 讓你用**零成本**（Oracle Cloud 免費）建立一個**無限裝
 - [Headscale — GitHub Repository](https://github.com/juanfont/headscale)
 - [Headscale — Official Documentation](https://headscale.net/)
 - [Headscale — Config Example](https://github.com/juanfont/headscale/blob/main/config-example.yaml)
-- [Headscale — Features](https://headscale.net/stable/ref/features/)
+- [Headscale — Features](https://headscale.net/stable/about/features/)
 - [Headscale — DERP Configuration](https://headscale.net/stable/ref/derp/)
 - [Tailscale — DERP Servers](https://tailscale.com/kb/1232/derp-servers)
 - [Tailscale DERP Map（即時節點清單）](https://controlplane.tailscale.com/derpmap/default)

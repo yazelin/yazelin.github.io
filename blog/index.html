@@ -34,6 +34,7 @@ description: 林亞澤的文章：AI 工具怎麼用、Larch 視覺小說怎麼�
       {% assign feats = site.posts | where: "featured", true %}
       {% for p in feats %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}
     </ol>
+    {% include topic-nav.html %}
     <p><a href="{{ '/tags/' | relative_url }}">依標籤找</a></p>
   </aside>
 </div>

@@ -29,6 +29,9 @@ layout: default
   </section>
   {% endif %}
   {% if page.tags.size > 0 %}
+  {% assign tps = site.pages | where: "layout", "topic" | sort: "order" %}
+  {% capture tl %}{% for t in tps %}{% assign hit = t.topic_tags | where_exp: "g", "page.tags contains g" %}{% if hit.size > 0 %}<a href="{{ t.url | relative_url }}">{{ t.title }}</a>{% endif %}{% endfor %}{% endcapture %}
+  {% if tl != "" %}<nav class="post-topics" aria-label="這篇的主題"><h2>同主題的文章</h2>{{ tl }}</nav>{% endif %}
   <div class="post-tags">
     {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}
   </div>

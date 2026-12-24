@@ -251,4 +251,4 @@ ralph-any 的三個核心價值：
 - [ralph-any PyPI](https://pypi.org/project/ralph-any/)
 - [claude-code-acp-py](https://github.com/yazelin/claude-code-acp-py)
 - [copilot-ralph（原版 TypeScript）](https://github.com/doggy8088/copilot-ralph)
-- [ACP 協議說明](https://docs.anthropic.com/en/docs/claude-code/acp)
+- [ACP 協議說明](https://agentclientprotocol.com/)

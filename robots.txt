@@ -31,5 +31,34 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://yazelin.github.io/sitemap.xml
+# 專案站:沒有自己網站地圖的由 scripts/project_sitemap.py 每週彙整,其餘列各站自己的
+Sitemap: https://yazelin.github.io/sitemap-projects.xml
+Sitemap: https://yazelin.github.io/ai-brain-site/sitemap.xml
+Sitemap: https://yazelin.github.io/ai-chant-magic/sitemap.xml
+Sitemap: https://yazelin.github.io/ai-comic-starter/sitemap.xml
+Sitemap: https://yazelin.github.io/ai-font-styles/sitemap.xml
+Sitemap: https://yazelin.github.io/ai-goal-grid-course/sitemap.xml
+Sitemap: https://yazelin.github.io/ai-marketing-pages-course/sitemap.xml
+Sitemap: https://yazelin.github.io/ai-tarot-companion/sitemap.xml
+Sitemap: https://yazelin.github.io/awei-voice/sitemap.xml
+Sitemap: https://yazelin.github.io/catime/sitemap.xml
+Sitemap: https://yazelin.github.io/comic-studio/sitemap.xml
+Sitemap: https://yazelin.github.io/dotnet10-csharp-file-demo/sitemap.xml
+Sitemap: https://yazelin.github.io/emoji-slot-machine/sitemap.xml
+Sitemap: https://yazelin.github.io/gewu-jianghu-web/sitemap.xml
+Sitemap: https://yazelin.github.io/glitch-music/sitemap.xml
+Sitemap: https://yazelin.github.io/glitch-vn/sitemap.xml
+Sitemap: https://yazelin.github.io/ipas-ai-quiz/sitemap.xml
+Sitemap: https://yazelin.github.io/line-chat-maker/sitemap.xml
+Sitemap: https://yazelin.github.io/line-sticker-studio/sitemap.xml
+Sitemap: https://yazelin.github.io/mandarin-hakka/sitemap.xml
 Sitemap: https://yazelin.github.io/mandarin-taigi/sitemap.xml
+Sitemap: https://yazelin.github.io/neko-tensei/sitemap.xml
+Sitemap: https://yazelin.github.io/promo-video-skill/sitemap.xml
+Sitemap: https://yazelin.github.io/quiz-deploy-test/sitemap.xml
+Sitemap: https://yazelin.github.io/roll-formosa/sitemap.xml
 Sitemap: https://yazelin.github.io/taigi-news-reader/sitemap.xml
+Sitemap: https://yazelin.github.io/taiwan-people/sitemap.xml
+Sitemap: https://yazelin.github.io/token-unlimited/sitemap.xml
+Sitemap: https://yazelin.github.io/token-unlimited-comic/sitemap.xml
+Sitemap: https://yazelin.github.io/world-tree/sitemap.xml

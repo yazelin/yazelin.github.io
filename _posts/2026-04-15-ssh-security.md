@@ -659,7 +659,7 @@ SSH 資安的核心原則只有一個：**減少攻擊面**。
 ## 參考資源
 
 - [sshd_config(5) — OpenBSD Manual Pages](https://man.openbsd.org/sshd_config.5)
-- [fail2ban — Official Documentation](https://www.fail2ban.org/wiki/index.php/Main_Page)
+- [fail2ban — Official Documentation](https://github.com/fail2ban/fail2ban)
 - [fail2ban — GitHub Repository](https://github.com/fail2ban/fail2ban)
 - [UFW — Ubuntu Community Help](https://help.ubuntu.com/community/UFW)
 - [Google Authenticator PAM Module — GitHub](https://github.com/google/google-authenticator-libpam)

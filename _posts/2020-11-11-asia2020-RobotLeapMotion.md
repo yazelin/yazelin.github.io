@@ -61,7 +61,7 @@ categories: [教學, RobotSim, KUKA, LeapMotion]
   - [Unity 官網](https://store.unity.com/#plans-individual)
 
 - **Leap Motion SDK**：手勢辨識軟體開發套件
-  - [Leap Motion Unity SDK](https://developer.leapmotion.com/unity)
+  - Leap Motion Unity SDK（原網頁已下架）
 
 **機器手臂程式：**
 - **KRL (KUKA Robot Language)**：機器手臂控制語言

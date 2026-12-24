@@ -10,6 +10,7 @@ description: "用標籤找文章：AI、Larch、LINE Bot、Claude Code、工業�
 
 {% comment %} ponytail: 直接用 site.tags(Jekyll 內建的標籤→文章對照),不自己拼字串。上面一排是索引,下面寬螢幕排多欄 {% endcomment %}
 {% assign tags = site.tags | sort %}
+{% include topic-nav.html %}
 <h2 class="tag-cloud-title">常用標籤</h2>
 <nav class="tag-cloud" aria-label="常用標籤">
   {% comment %} 標籤有好幾百個,索引只列三篇以上的;全部的在下面 {% endcomment %}

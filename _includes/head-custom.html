@@ -48,6 +48,8 @@
       },
       "author": { "@id": "{{ _home }}#yaze" }
     }
+    {%- elsif page.layout == "topic" %},
+    { "@type": "CollectionPage", "@id": "{{ _url }}#page", "url": "{{ _url }}", "name": {{ page.title | jsonify }}, "description": {{ _desc | jsonify }}, "inLanguage": "zh-Hant-TW", "isPartOf": { "@id": "{{ _home }}#website" }, "author": { "@id": "{{ _home }}#yaze" } }
     {%- elsif page.url == "/about/" %},
     { "@type": "ProfilePage", "url": "{{ _url }}", "mainEntity": { "@id": "{{ _home }}#yaze" } }
     {%- endif %}
@@ -55,6 +57,7 @@
     {%- if page.layout == "post" -%}{%- assign _sec = "文章" -%}{%- assign _sec_url = "/blog/" -%}
     {%- elsif page.layout == "event" -%}{%- assign _sec = "活動" -%}{%- assign _sec_url = "/events/" -%}
     {%- elsif page.layout == "character" -%}{%- assign _sec = "角色" -%}{%- assign _sec_url = "/characters/" -%}{%- endif -%}
+    {%- if page.layout == "topic" -%}{%- assign _sec = "文章" -%}{%- assign _sec_url = "/blog/" -%}{%- endif -%}
     {%- if _sec != "" %},
     {
       "@type": "BreadcrumbList", "itemListElement": [

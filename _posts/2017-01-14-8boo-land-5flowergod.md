@@ -529,7 +529,7 @@ categories: [專案, Unity, 互動藝術]
 
 **新聞報導：**
 - [高雄期間限定「8咘的搞怪樂園」開幕！陪小朋友過春節 - ETtoday旅遊雲](https://travel.ettoday.net/article/849287.htm)
-- [五月天演唱會幕後團隊 8000坪搞怪樂園 - MOOK景點家](https://www.mook.com.tw/article.php?op=articleinfo&articleid=14538)
+- 五月天演唱會幕後團隊 8000坪搞怪樂園 - MOOK景點家（原網頁已下架）
 - [8咘的搞怪樂園 五月天加持 - 中國時報](https://www.chinatimes.com/newspapers/20170104000553-260107)
 - [高雄場現場遊記 - 跟澳門仔凱恩去吃喝玩樂](https://www.kahnmacau.com/2017/01/binlive.html)
 - [8咘的搞怪樂園活動資訊 - abic愛貝客親子遊](https://www.abic.com.tw/place/view/id/9365)
