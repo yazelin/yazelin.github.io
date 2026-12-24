@@ -67,9 +67,9 @@ a:hover { text-decoration-color: var(--seal); }
 img { max-width: 100%; height: auto; }
 h1, h2, h3 { font-family: var(--serif); line-height: 1.35; letter-spacing: .03em; font-weight: 900; }
 h3 { font-weight: 700; }
-code { background: var(--accent-weak); padding: .12em .4em; border-radius: 3px; font-size: .88em; }
+code { overflow-wrap: anywhere; background: var(--accent-weak); padding: .12em .4em; border-radius: 3px; font-size: .88em; }
 pre { background: #1a1a1a; color: #f1f1f1; padding: 1.1rem 1.3rem; border-radius: 4px; overflow-x: auto; line-height: 1.6; font-size: .9rem; }
-pre code { background: none; padding: 0; color: inherit; }
+pre code { overflow-wrap: normal; background: none; padding: 0; color: inherit; }
 blockquote { margin: 1.75rem 0; padding: .25rem 0 .25rem 1.25rem; border-left: 3px solid var(--carbon); color: var(--ink-2); }
 hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 table { border-collapse: collapse; width: 100%; font-size: .92rem; display: block; overflow-x: auto; }
@@ -389,7 +389,7 @@ main:has(.band--denim) + .site-footer { margin-top: 0; }
 .reads { --acc: #7fae5a; background: var(--white); }
 
 /* 每一段頂上一個大英文字,底下才是中文標題;方塊是那段角色的顏色 */
-.sec-en { margin: 0 0 .6rem; font-family: var(--num); font-weight: 600; font-size: clamp(3.2rem, 7.5vw, 6.8rem); line-height: .82; letter-spacing: .01em; color: var(--ink); text-transform: uppercase; }
+.sec-en { margin: 0 0 1.15rem; font-family: var(--num); font-weight: 600; font-size: clamp(3.2rem, 7.5vw, 6.8rem); line-height: .82; letter-spacing: .01em; color: var(--ink); text-transform: uppercase; }
 .sec-en::after { content: ""; display: inline-block; width: .16em; height: .16em; margin-left: .1em; background: var(--acc, var(--mint)); border-radius: 2px; }
 .band--denim .sec-en, .band--denim .collab { color: light-dark(var(--ink), #fff); }
 /* 「本段聯動」:左邊一條角色色 */
@@ -509,9 +509,11 @@ main:has(.band--denim) + .site-footer { margin-top: 0; }
 .roster a::before, .guest::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: var(--acc); }
 .roster a:hover, .guest:hover { transform: translateY(-6px); box-shadow: 0 22px 40px -18px color-mix(in srgb, var(--acc) 70%, #000); }
 .roster a:hover img, .guest:hover img { transform: scale(1.05); }
-.r-en, .r-name { position: absolute; left: 1.1rem; right: 1rem; text-shadow: 0 1px 8px rgb(0 0 0 / .6); }
-.r-en { bottom: 3.3rem; font-family: var(--num); font-weight: 600; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: color-mix(in srgb, var(--acc) 35%, #fff); }
-.r-name { bottom: 1.1rem; font-family: var(--serif); font-weight: 900; font-size: 1.55rem; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* 名字可能很長:兩行都從下緣往上長,不截字 */
+.roster a, .guest { display: flex; flex-direction: column; justify-content: flex-end; padding: 1.1rem 1rem 1.2rem 1.1rem; }
+.r-en, .r-name { display: block; text-shadow: 0 1px 8px rgb(0 0 0 / .6); }
+.r-en { margin-bottom: .2rem; font-family: var(--num); font-weight: 600; font-size: .85rem; line-height: 1.3; letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--acc) 35%, #fff); }
+.r-name { font-family: var(--serif); font-weight: 900; font-size: 1.5rem; line-height: 1.25; text-wrap: balance; }
 
 /* 從工廠到 AI:黑洞先生的段。字留在左邊六成,右邊給他站 */
 .swap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1rem 4rem; align-items: center; padding-right: calc(var(--gut) + clamp(14rem, 28vw, 26rem)); }
@@ -794,6 +796,7 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
 .now-card h3 { margin: 0; font-family: var(--serif); font-weight: 900; font-size: 1.9rem; line-height: 1.2; }
 .now-card h3 a { color: inherit; text-decoration: none; }
 .now-card h3 a:hover, .now-latest:hover b { color: var(--acc); }
+.now-catime .now-pic img { object-position: 50% 35%; }
 .now-text { align-self: flex-end; padding: 1.6rem 1.7rem; width: 100%; }
 .now-job { margin: .35rem 0 1.1rem; color: #d6cfea; line-height: 1.7; }
 .now-latest { display: block; padding: .7rem 0 0 .9rem; border-left: 3px solid var(--acc); padding: .1rem 0 .1rem .9rem; color: #fff; text-decoration: none; line-height: 1.55; }
@@ -807,13 +810,14 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
 .now-glitch .now-text { margin-left: auto; width: 60%; padding-left: 0; }
 .now-short { position: absolute; right: 1.7rem; top: 1.7rem; width: 9.5rem; aspect-ratio: 9 / 14; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px -12px rgb(0 0 0 / .7); }
 .now-short img { width: 100%; height: 100%; object-fit: cover; }
-.now-yori, .now-mori, .now-larch, .now-wed { flex-direction: column; }
+.now-yori, .now-mori, .now-larch, .now-catime, .now-wed { flex-direction: column; }
 .now-yori { grid-column: span 5; background: #3a2c18; }
 .now-pic { flex: 1; min-height: 0; position: relative; }
 .now-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .now-card > .now-pic + .now-text { flex: none; align-self: stretch; }
-.now-mori, .now-larch, .now-wed { grid-column: span 4; }
-.now-mori .now-pic, .now-larch .now-pic, .now-wed .now-pic { flex: none; aspect-ratio: 16 / 9; }
+.now-mori, .now-larch, .now-catime, .now-wed { grid-column: span 3; }
+.now-catime { background: #56283a; }
+.now-mori .now-pic, .now-larch .now-pic, .now-catime .now-pic, .now-wed .now-pic { flex: none; aspect-ratio: 16 / 9; }
 .now-mori .now-pic img { object-position: 50% 18%; }
 .now-mori { background: #22331d; }
 .now-larch { background: #14332d; }
@@ -826,8 +830,7 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
 @media (max-width: 1000px) {
   .now-glitch, .now-yori { grid-column: 1 / -1; }
   .now-yori { min-height: 34rem; }
-  .now-mori, .now-larch { grid-column: span 6; }
-  .now-wed { grid-column: 1 / -1; min-height: 0; }
+  .now-mori, .now-larch, .now-catime, .now-wed { grid-column: span 6; }
 }
 @media (max-width: 700px) {
   .stage { aspect-ratio: 4 / 5; }
@@ -835,7 +838,7 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
   .stage::before { background: linear-gradient(180deg, rgb(10 8 20 / .85) 0%, rgb(10 8 20 / .3) 45%, transparent 60%), linear-gradient(0deg, rgb(10 8 20 / .8) 0%, transparent 30%); }
   .board { top: 10%; height: 25%; }
   .hero-ask { max-width: none; }
-  .now-mori, .now-larch { grid-column: 1 / -1; min-height: 0; }
+  .now-mori, .now-larch, .now-catime, .now-wed { grid-column: 1 / -1; min-height: 0; }
   .now .sec-head { margin-bottom: 1.8rem; }
   .caption { right: 52%; }
   .pip { left: auto; right: 10px; flex-direction: row-reverse; }
@@ -848,3 +851,10 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
 
 .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; margin: 1rem 0; font-size: .92rem; }
 .footer-nav a { color: inherit; }
+
+/* 手機選單:六項一排看得完,不用左右滑 */
+@media (max-width: 640px) {
+  .site-nav nav { justify-content: space-between; gap: 0; width: 100%; mask-image: none; -webkit-mask-image: none; }
+  .site-nav nav a { letter-spacing: 0; font-size: clamp(.86rem, 4vw, 1.02rem); white-space: nowrap; }
+}
+.reads .vod-group { margin-top: 3rem; }

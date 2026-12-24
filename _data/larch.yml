@@ -1,5 +1,20 @@
 # Larch 作品的站內快照:縮圖檔名、公開站。/larch/ 的數字與新作品即時讀 larch-showcase 的 works.json,這份只管站內交叉連結。
 # 文章或角色頁要掛某部作品,在 front matter 寫 larch: [id 前八碼]。新作品上架後補一行、補縮圖(images/larch/<id>.webp,800 寬)。
+- id: "afd31a3b"
+  title: "墨律 RaRein"
+  play: https://larch.ink/play/market/afd31a3b-31d4-4adb-8eef-7f041e9b15be
+- id: "47b3ce35"
+  title: "黑潮之刃"
+  play: https://larch.ink/play/market/47b3ce35-19dd-4c62-a71a-386ba4e2f877
+- id: "5a0eb3f2"
+  title: "墨的回信"
+  play: https://larch.ink/play/market/5a0eb3f2-e0b8-4d96-8a49-ef00cf83ef88
+- id: "0d66b386"
+  title: "格莉奇的搬家日"
+  play: https://larch.ink/play/market/0d66b386-e13b-4a2c-afe0-b3afcfe269cc
+- id: "db9de0c0"
+  title: "第一個上車的是我"
+  play: https://larch.ink/play/market/db9de0c0-42f2-4100-8924-ee0490468640
 - id: "66dcf6a2"
   title: "我和三個 AI 的試戀期，倒數 30 天？！"
   play: https://yazelin-chayu.larch.games

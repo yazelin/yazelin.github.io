@@ -133,13 +133,18 @@
   "title": "Catime",
   "url": "https://yazelin.github.io/catime/",
   "img": "catime.webp",
-  "desc": "每小時自動生一隻 AI 貓，已累積兩千多隻的圖庫。",
+  "desc": "AI 自己畫貓的圖庫，已累積三千六百多隻。同一批貓在 Larch 上排成時尚雜誌《卯時》。",
   "made": [
    "生圖以 gemini-3-pro-image-preview 為主、gpt-image-2 次之",
    "人工只動了 28 天，其餘每小時由排程自己跑，攤在 189 天"
   ],
-  "series": [],
-  "line": "每小時自動生一隻 AI 貓，已經兩千多隻了。兩千多隻……系統讀取中……",
+  "series": [
+   {
+    "title": "雜誌版《卯時》(Larch)",
+    "url": "https://larch.ink/play/market/f82f135a-5da0-4d2f-babb-be6478968b7e"
+   }
+  ],
+  "line": "AI 自己畫的貓，已經三千六百多隻了。三千六百……系統讀取中……",
   "kind": "play",
   "badge": "動手 28 天"
  },

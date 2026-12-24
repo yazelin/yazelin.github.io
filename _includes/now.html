@@ -63,6 +63,19 @@
     </article>
     {% endif %}
 
+    {% if n.catime %}
+    {% assign maoshi = site.data.larch | where: "id", "f82f135a" | first %}
+    <article class="now-card now-catime" style="--acc: #ff9fb6">
+      <a class="now-pic" href="{{ n.catime.url }}" tabindex="-1" aria-hidden="true"><img src="{{ n.catime.img }}" alt="" loading="lazy"></a>
+      <div class="now-text">
+        <h3><a href="{{ '/characters/catime/' | relative_url }}">catime</a></h3>
+        <p class="now-job">AI 自己畫貓，已經 {{ n.catime.count }} 隻。同一批貓有兩種看法：網頁圖庫，和 Larch 上的時尚雜誌《卯時》。</p>
+        <a class="now-latest" href="{{ n.catime.url }}"><span>最新一隻</span><b>{{ n.catime.title }}</b></a>
+        <p class="now-links"><a href="{{ n.catime.url }}">逛圖庫</a><a href="{{ maoshi.play }}">翻《卯時》</a></p>
+      </div>
+    </article>
+    {% endif %}
+
     <article class="now-card now-wed" style="--acc: #ffd27a">
       {% assign wed = ev | default: last_ev %}{% if wed.hero %}<a class="now-pic" href="{{ wed.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ wed.hero | relative_url }}" alt="" loading="lazy"></a>{% endif %}
       {% assign e = ev | default: last_ev %}

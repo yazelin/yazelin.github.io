@@ -2,7 +2,7 @@
 
 用法:python3 scripts/now.py          抓一次,有變才寫檔
 每一格各自抓,抓不到就保留上次的內容,不會把整份弄空。
-來源都是公開的:格莉奇的 YouTube 頻道、優理日記、Mori 筆記、larch-showcase。
+來源都是公開的:格莉奇的 YouTube 頻道、優理日記、Mori 筆記、larch-showcase、catime。
 活動場次不在這裡:首頁直接讀 events/ 的頁面。
 """
 import datetime, json, os, re, sys, urllib.request
@@ -76,11 +76,17 @@ def larch():
             "date": w["publishedAt"][:10], "url": "https://larch.ink/play/market/" + w["id"], "img": w["coverUrl"]}
 
 
+def catime():
+    ok = [c for c in json.loads(get(RAW + "catime/main/catlist.json")) if c.get("status") == "success"]
+    c = ok[-1]
+    return {"count": len(ok), "title": c["title"], "date": c["timestamp"][:10], "url": SITE + "catime/", "img": c["url"]}
+
+
 def main():
     try: old = json.load(open(OUT, encoding="utf-8"))
     except (OSError, ValueError): old = {}
     new = {k: v for k, v in old.items() if k != "updated"}
-    for name, fn in (("glitch", glitch), ("yori", yori), ("mori", mori), ("larch", larch)):
+    for name, fn in (("glitch", glitch), ("yori", yori), ("mori", mori), ("larch", larch), ("catime", catime)):
         try:
             got = fn()
             # 同一支影片換了來源沒有日期時,留住原本的日期

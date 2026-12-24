@@ -98,7 +98,7 @@ share-description: 林亞澤做了十幾年工業自動化，現在程式都交�
   </ul>
   <p class="more"><a href="{{ '/characters/' | relative_url }}">全部角色</a></p>
   <h3 class="vod-group">Larch 視覺小說</h3>
-  {% assign lh = "a2a10427,66dcf6a2,2375b478,84724c70" | split: "," %}
+  {% assign lh = "5a0eb3f2,47b3ce35,db9de0c0,66dcf6a2" | split: "," %}
   {% include larch-cards.html ids=lh %}
   <p class="more"><a href="{{ '/larch/' | relative_url }}">全部 Larch 作品</a></p>
 </section>
@@ -122,7 +122,13 @@ share-description: 林亞澤做了十幾年工業自動化，現在程式都交�
 <section class="band reads" aria-labelledby="reads-title">
   <p class="sec-en" aria-hidden="true">Reading</p>
   <p class="collab"><span>本段聯動</span><a href="{{ '/characters/mori/' | relative_url }}">Mori</a></p>
-  <h2 id="reads-title">從這幾篇開始讀</h2>
+  <h2 id="reads-title">最近寫的</h2>
+  <ul class="featured-list">
+    {% for p in site.posts limit: 4 %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a><p class="why">{{ p.date | date: "%Y/%-m/%-d" }}</p></li>
+    {% endfor %}
+  </ul>
+  <h3 class="vod-group">第一次來，從這幾篇開始</h3>
   <ul class="featured-list">
     {% assign feats = site.posts | where: "featured", true %}
     {% for p in feats %}

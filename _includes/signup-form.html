@@ -9,14 +9,14 @@
 </style>
 <div class="community-join">
   <h2>來 AI 許願池社群</h2>
-  <p class="section-lead">這裡的東西大多是被許願出來的。想看我做什麼、或想丟一個願望進來,社群比 email 快。</p>
+  <p class="section-lead">這裡的作品大多是被許願出來的。想看我做什麼、或想丟一個願望進來，社群比 email 快。</p>
   <a class="community-cta" href="{{ site.line_community_url }}" target="_blank" rel="noopener"><svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>加入 AI 許願池社群</a>
 </div>
 {% endif %}
 
 <div class="signup">
   <h2>保持聯絡</h2>
-  <p class="section-lead">留個 email,有新文章或新作品上線時告訴你。</p>
+  <p class="section-lead">留個 email，有新文章或新作品上線時告訴你。</p>
   <form data-signup data-source="{{ include.source | default: 'blog' }}">
     <input type="email" name="email" placeholder="you@example.com" aria-label="Email" required>
     <input type="hidden" name="company" value="">
@@ -37,9 +37,9 @@ document.querySelectorAll('form[data-signup]').forEach(function (f) {
         body: JSON.stringify({ email: f.email.value, company: f.company.value, source: f.dataset.source })
       });
       var d = await r.json();
-      msg.textContent = d.ok ? (d.already ? '這個 email 已經訂閱過了。' : '訂閱成功,之後見。') : '出了點問題,再試一次。';
+      msg.textContent = d.ok ? (d.already ? '這個 email 已經訂閱過了。' : '訂閱成功，之後見。') : '出了點問題，再試一次。';
       if (d.ok && !d.already) f.reset();
-    } catch (err) { msg.textContent = '網路怪怪的,稍後再試。'; }
+    } catch (err) { msg.textContent = '網路怪怪的，稍後再試。'; }
   });
 });
 </script>

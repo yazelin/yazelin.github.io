@@ -37,7 +37,11 @@ members:
 appearances:
   - title: catime
     url: https://yazelin.github.io/catime/
-    note: 每小時一隻新的貓，已經自動跑了好幾個月
+    note: 網頁圖庫，每隻貓都附當時的提示詞與小故事
+  - title: 卯時（Larch）
+    url: https://larch.ink/play/market/f82f135a-5da0-4d2f-babb-be6478968b7e
+    note: 同一批貓，排成彩色時尚雜誌
+larch: ["f82f135a"]
 ---
 
 catime 每小時自動生一隻貓，多數是當次才出現的新面孔。這四隻是固定班底，會反覆回來。

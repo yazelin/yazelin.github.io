@@ -39,7 +39,7 @@ works_wall: true
 - [iPAS AI 模擬考](https://yazelin.github.io/ipas-ai-quiz/)：790 題歷屆考古題，純前端 + Cloudflare 同步
 - [AI 社團許願池](https://yazelin.github.io/wish-pool/)：AI 對話引導 + 協作公開牆，伺服器簽章防繞過
 - [LINE 貼圖製造機](https://yazelin.github.io/line-sticker-studio/)：上傳一張角色圖，AI 產出一整組可上架的 LINE 貼圖，一路擴充成含素材庫、組包出貨的小工作室
-- [Catime](https://yazelin.github.io/catime/)：每小時自動生一隻 AI 貓，已累積 2300+ 隻
+- [Catime](https://yazelin.github.io/catime/)：AI 自己畫貓，已累積三千六百多隻。同一批貓的雜誌版是 Larch 上的[《卯時》](https://larch.ink/play/market/f82f135a-5da0-4d2f-babb-be6478968b7e)
 - [AI 生圖字體風格庫](https://yazelin.github.io/ai-font-styles/)：上百種字體風格提示詞，每天自動多一種
 - [行銷頁健檢器](https://yazelin.github.io/marketing-page-checker/)：貼網址自動檢查 OG/SEO/CTA/速度
 - [紅海釣具 fishtool.tw](https://fishtool-tw.vercel.app/)：把 IIS + Classic ASP 老站重建成 Astro v5，2 萬+ 商品

@@ -36,7 +36,7 @@
 
 - [web-effects-collector](https://yazelin.github.io/web-effects-collector/) — 90 個開源網頁特效彙整 + Playground
 - [mori-canvas](https://yazelin.github.io/mori-canvas/) — 自架 AI 會議白板(speech/transcribe)
-- [catime](https://yazelin.github.io/catime) — 每小時自動 AI 生成一張貓圖
+- [catime](https://yazelin.github.io/catime/) — AI 自動畫貓的圖庫。同一批貓的雜誌版是 Larch 上的[《卯時》](https://larch.ink/play/market/f82f135a-5da0-4d2f-babb-be6478968b7e)
 - [PromptFill](https://yazelin.github.io/PromptFill/) — prompt 填空工具
 - [AgentPulse](https://yazelin.github.io/AgentPulse/) — AI coding assistant 的 Dynamic Island 監控
 - [webgl-flow-simulation](https://yazelin.github.io/webgl-flow-simulation/) — WebGL 流體模擬
