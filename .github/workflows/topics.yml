@@ -1,0 +1,23 @@
+name: 每週題材清單
+# 每週一早上比對公開 repo 與 Larch 新作,把還沒寫成文章的列進同一張 issue。只列題材,不寫文章。
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  topics:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 scripts/post_candidates.py 28 > topics.md
+          n=$(gh issue list --state open --search '"還沒寫成文章的題材" in:title' --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file topics.md
+          else gh issue create --title "還沒寫成文章的題材" --body-file topics.md; fi
