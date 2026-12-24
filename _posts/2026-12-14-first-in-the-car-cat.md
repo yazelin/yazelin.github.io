@@ -71,8 +71,8 @@ Larch 活動頁上，Mana 的新家掉了十五件東西，其中一件是一隻
 - 看到被丟下的動物：打 1959 動物保護專線。
 - 想捐物資：先打電話問附近的動物之家現在缺什麼。[公開站整理了 32 處公立動物之家的電話](https://yazelin.github.io/larch-box-cat/#shelters)，手機上點號碼就能撥。
 
-## 誰做了什麼
+## 音樂與音效
 
-題目方向、要改編真實新聞、要引導認養、蠟筆畫風、每一版要不要，是我決定的。查新聞、寫劇本、產圖、找音效、在 Larch 組起來，是我交給 Claude 做的。圖是 AI 產的，配樂用 Gemini 的音樂生成。貓叫、呼嚕和雷聲是 Freesound 上授權寫明 CC0 的真實錄音。
+配樂用 Gemini 的音樂生成。貓叫、呼嚕和雷聲是 Freesound 上授權寫明 CC0 的真實錄音。
 
 原始碼公開在 [GitHub](https://github.com/yazelin/larch-box-cat)，更細的做法在[製作手記](https://yazelin.github.io/larch-box-cat/making.html)。

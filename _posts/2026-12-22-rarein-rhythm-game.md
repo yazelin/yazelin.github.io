@@ -57,4 +57,4 @@ share-description: 墨律 RaRein 是用八相墨文做的網頁節奏遊戲，�
 
 如果你的作品有主題曲、片尾曲，或任何有人聲的歌，想讓它變成一首可以打的譜，歡迎給我 YouTube 連結或音檔，有歌詞更好。可以在 [LINE 社群](/line/)找我，或在 Larch 作品頁留言。
 
-程式是 AI 寫的，原始碼公開在 [GitHub](https://github.com/yazelin/rarein)。歌曲版權屬於各自的作者。
+原始碼公開在 [GitHub](https://github.com/yazelin/rarein)。歌曲版權屬於各自的作者。
