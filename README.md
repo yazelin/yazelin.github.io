@@ -42,7 +42,7 @@
   載不起來或使用者關掉動畫時,顯示靜態圖 `images/characters/glitch-bust.webp`。本機看要把 ai-brain-site 掛在同一個伺服器的 `/ai-brain-site/`。
 - 首頁「他們今天在做什麼」讀 `_data/now.json`,由 `scripts/now.py` 產生,`.github/workflows/now.yml` 每六小時跑一次;
   某一格抓不到就保留上次的值。週三直播那格讀 `events/` 的 `event_date`。
-- 漏寫的題材:`.github/workflows/topics.yml` 每週一跑 `scripts/post_candidates.py`,更新同一張 issue「還沒寫成文章的題材」。
+- 漏寫的題材:`.github/workflows/topics.yml` 每週一跑 `scripts/post_candidates.py`,更新 `TOPICS.md`。
 - 搜尋用的標題與結構化資料:頁面 front matter 可寫 `seo_title`(整句標題);`_includes/head-custom.html` 依版型輸出人物、文章、活動、角色資料。
 - 格莉奇的台詞照 ai-brain-site `persona.json` 的設定寫,事實只能改寫站上已核可的文案。
   色票寫在 `site.css` 開頭(她的薄荷 #7cf3c0、霓虹紫 #b78bff 只當點綴),有深色模式;

@@ -103,4 +103,5 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
+  - TOPICS.md
   - CNAME
