@@ -858,3 +858,10 @@ main > .page:has(.tag-index) { max-width: var(--maxw-wide); }
   .site-nav nav a { letter-spacing: 0; font-size: clamp(.86rem, 4vw, 1.02rem); white-space: nowrap; }
 }
 .reads .vod-group { margin-top: 3rem; }
+
+/* 內文嵌入的影片、圖、表格、程式碼一律不超出欄寬 */
+main iframe[src*="youtube"] { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
+main div[style*="aspect-ratio"] > iframe[src*="youtube"] { height: 100%; }
+main :is(iframe, video, img, svg, canvas):not(.stage *) { max-width: 100%; }
+/* 長網址、長檔名在手機上要能斷行 */
+main :is(p, li, td, blockquote, h1, h2, h3, a, strong) { overflow-wrap: anywhere; }
