@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "原作者在直播聊天室寫信給我！｜《房子也想搬家》",
-  "url": "https://www.youtube.com/shorts/-vwjx4B-9ZE",
-  "img": "https://i.ytimg.com/vi/-vwjx4B-9ZE/oardefault.jpg",
-  "date": "2026-12-25"
+  "title": "搬家公司開演唱會，我負責抓拍子！｜《搖滾搬家公司》",
+  "url": "https://www.youtube.com/shorts/LEx9CVYu9-E",
+  "img": "https://i.ytimg.com/vi/LEx9CVYu9-E/oardefault.jpg",
+  "date": "2026-12-26"
  },
  "yori": {
   "title": "冰箱會長東西嗎",
@@ -14,26 +14,26 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0144-yori-growth-log.webp"
  },
  "mori": {
-  "title": "Pangram 誤判拆解與時間盲點",
-  "text": "XDA 主編 Adam Conway 花了 3 個月測試 AI 偵測器 Pangram，在 2025 年隨機抽出的 19 篇文章中，有 6 篇被標出疑似 AI 生成片段。他把某…",
-  "date": "2026-12-25",
+  "title": "Google 用 ADK 與 MCP 管資料中心供應鏈",
+  "text": "Google 在 2026 年 12 月 22 日的文章說明，他們用 ADK、Gemini 4 Hydrogen 與 Remote MCP 整合 100 多個資料來源，處理製造…",
+  "date": "2026-12-26",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
-  "count": 33,
-  "plays": 3259,
-  "title": "墨律 RaRein",
-  "text": "墨律 RaRein 是用八相墨文做的節奏遊戲。",
-  "date": "2026-12-21",
-  "url": "https://larch.ink/play/market/afd31a3b-31d4-4adb-8eef-7f041e9b15be",
-  "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-79b99153-93d9-4e86-a8b9-e0e083b0be7d/1797944663740_rarein-cover-1.1.0.webp"
+  "count": 34,
+  "plays": 3302,
+  "title": "提拉米蘇格拉底",
+  "text": "一隻貓叫提拉米，一個偵探叫蘇格。",
+  "date": "2026-12-25",
+  "url": "https://larch.ink/play/market/39bba2fa-ed32-496c-9667-45bd6678fa3f",
+  "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3665,
-  "title": "暖桌下的年糕守衛",
+  "count": 3666,
+  "title": "月光下的軌道辯論",
   "date": "2026-12-26",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-26_0525_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-26_0925_UTC.webp"
  },
- "updated": "2026-12-26 13:53"
+ "updated": "2026-12-26 21:04"
 }
