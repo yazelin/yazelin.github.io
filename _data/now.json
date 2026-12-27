@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "搬家公司開演唱會，我負責抓拍子！｜《搖滾搬家公司》",
-  "url": "https://www.youtube.com/shorts/LEx9CVYu9-E",
-  "img": "https://i.ytimg.com/vi/LEx9CVYu9-E/oardefault.jpg",
-  "date": "2026-12-26"
+  "title": "兩個字害我嘴巴打結｜《搖滾搬家公司》",
+  "url": "https://www.youtube.com/shorts/Yhxizz64gy8",
+  "img": "https://i.ytimg.com/vi/Yhxizz64gy8/oardefault.jpg",
+  "date": "2026-12-27"
  },
  "yori": {
   "title": "冰箱會長東西嗎",
@@ -14,14 +14,14 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0144-yori-growth-log.webp"
  },
  "mori": {
-  "title": "Google 用 ADK 與 MCP 管資料中心供應鏈",
-  "text": "Google 在 2026 年 12 月 22 日的文章說明，他們用 ADK、Gemini 4 Hydrogen 與 Remote MCP 整合 100 多個資料來源，處理製造…",
-  "date": "2026-12-26",
+  "title": "筆電開源模型追上前沿要多久",
+  "text": "Epoch AI 統計自 2024 年 1 月以來，能塞進 48GB MacBook Pro 的 400 億參數以下開源模型，平均落後前沿模型 11.2 個月；留言區則有人直接…",
+  "date": "2026-12-27",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
   "count": 34,
-  "plays": 3302,
+  "plays": 3374,
   "title": "提拉米蘇格拉底",
   "text": "一隻貓叫提拉米，一個偵探叫蘇格。",
   "date": "2026-12-25",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3672,
-  "title": "潟湖繩上的回眸",
+  "count": 3674,
+  "title": "乾船塢裡的充氣潮汐",
   "date": "2026-12-27",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-27_0425_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-27_1125_UTC.webp"
  },
- "updated": "2026-12-27 13:46"
+ "updated": "2026-12-27 21:17"
 }
