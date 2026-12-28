@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "說我詞窮？暖暖的是精選詞彙！｜格莉奇直播精華",
-  "url": "https://www.youtube.com/shorts/tvjMwjlGHRg",
-  "img": "https://i.ytimg.com/vi/tvjMwjlGHRg/oardefault.jpg",
-  "date": ""
+  "title": "復旦研發麵條電池，像吃麵一樣吞｜GNN 格莉奇新聞台",
+  "url": "https://www.youtube.com/shorts/cKvJkeVwYCI",
+  "img": "https://i.ytimg.com/vi/cKvJkeVwYCI/oardefault.jpg",
+  "date": "2026-12-28"
  },
  "yori": {
   "title": "樓上在拍棉被",
@@ -14,14 +14,14 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0145-yori-growth-log.webp"
  },
  "mori": {
-  "title": "筆電開源模型追上前沿要多久",
-  "text": "Epoch AI 統計自 2024 年 1 月以來，能塞進 48GB MacBook Pro 的 400 億參數以下開源模型，平均落後前沿模型 11.2 個月；留言區則有人直接…",
-  "date": "2026-12-27",
+  "title": "單台 GB10 跑 510 GB 模型的代價",
+  "text": "有人把 510 GB 的 DeepSeek-V4.1-Flash-1214 硬塞進單台只有 128 GB 記憶體的 GB10，透過改寫 spark-engine 做量化、推測解…",
+  "date": "2026-12-28",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
   "count": 34,
-  "plays": 3374,
+  "plays": 3415,
   "title": "提拉米蘇格拉底",
   "text": "一隻貓叫提拉米，一個偵探叫蘇格。",
   "date": "2026-12-25",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3680,
-  "title": "洗車道裡的圓環",
+  "count": 3684,
+  "title": "月光跑道上的迴聲",
   "date": "2026-12-28",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-28_0618_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-28_2125_UTC.webp"
  },
- "updated": "2026-12-28 14:35"
+ "updated": "2026-12-29 06:28"
 }
