@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "頭號粉絲怎麼把晚餐唱沒了？｜格莉奇小劇場 03",
-  "url": "https://www.youtube.com/shorts/cfRV7FkJyYw",
-  "img": "https://i.ytimg.com/vi/cfRV7FkJyYw/oardefault.jpg",
-  "date": ""
+  "title": "戴著拳擊手套，一分鐘氣球爆七百？｜GNN 格莉奇新聞台",
+  "url": "https://www.youtube.com/shorts/97XqPDPcSC0",
+  "img": "https://i.ytimg.com/vi/97XqPDPcSC0/oardefault.jpg",
+  "date": "2026-12-29"
  },
  "yori": {
   "title": "我在幫他找手機",
@@ -14,14 +14,14 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0146-yori-growth-log.webp"
  },
  "mori": {
-  "title": "單台 GB10 跑 510 GB 模型的代價",
-  "text": "有人把 510 GB 的 DeepSeek-V4.1-Flash-1214 硬塞進單台只有 128 GB 記憶體的 GB10，透過改寫 spark-engine 做量化、推測解…",
-  "date": "2026-12-28",
+  "title": "DeepSeek 工程師的自白與算力焦慮",
+  "text": "這篇 Hacker News 轉載的年度回顧，記錄 DeepSeek 研究員 Liu Shengyu 談他負責核心 attention kernel 的經驗與焦慮；他在 202…",
+  "date": "2026-12-29",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
   "count": 34,
-  "plays": 3415,
+  "plays": 3432,
   "title": "提拉米蘇格拉底",
   "text": "一隻貓叫提拉米，一個偵探叫蘇格。",
   "date": "2026-12-25",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3686,
-  "title": "燭光裡的電纜守聽者",
+  "count": 3689,
+  "title": "黃藍烤盤上的麻糬",
   "date": "2026-12-29",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-29_0525_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-29_1725_UTC.webp"
  },
- "updated": "2026-12-29 15:08"
+ "updated": "2026-12-30 03:58"
 }
