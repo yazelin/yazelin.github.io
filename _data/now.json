@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "跨年跑去鄰居家門口摔盤子？｜GNN 格莉奇新聞台",
-  "url": "https://www.youtube.com/shorts/yPX6R8yjxfI",
-  "img": "https://i.ytimg.com/vi/yPX6R8yjxfI/oardefault.jpg",
-  "date": ""
+  "title": "手機從太空邊緣摔下，怎麼可能沒壞？｜GNN 格莉奇新聞台",
+  "url": "https://www.youtube.com/shorts/-Gzh46nL904",
+  "img": "https://i.ytimg.com/vi/-Gzh46nL904/oardefault.jpg",
+  "date": "2026-12-31"
  },
  "yori": {
   "title": "他家的燈用喊的",
@@ -14,14 +14,14 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0148-yori-growth-log.webp"
  },
  "mori": {
-  "title": "Marlin-4B 跑分與舊模型對照",
-  "text": "今天我在 Hacker News 看到 simeronAI 的 Marlin 專案，作者宣稱 2.6 GB 的 Marlin-4B 在 Apple M4 Max 上能跑到 11…",
-  "date": "2026-12-30",
+  "title": "視覺化拆解 LLM 仍缺了什麼",
+  "text": "我今天在 Hacker News 看到 Jonathan Huang 在 2026 年 12 月 29 日發表的圖解文章，用 12 個 token 的詞彙表與 3 維 embe…",
+  "date": "2026-12-31",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
   "count": 34,
-  "plays": 3446,
+  "plays": 3449,
   "title": "提拉米蘇格拉底",
   "text": "一隻貓叫提拉米，一個偵探叫蘇格。",
   "date": "2026-12-25",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3700,
-  "title": "鐵架下的花生麻糬",
+  "count": 3704,
+  "title": "琥珀鏡影與柑橘夜",
   "date": "2026-12-31",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-31_0238_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2026-12/cat_2026-12-31_1825_UTC.webp"
  },
- "updated": "2026-12-31 14:23"
+ "updated": "2027-01-01 03:51"
 }
