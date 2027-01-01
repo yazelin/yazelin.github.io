@@ -1,9 +1,9 @@
 {
  "glitch": {
-  "title": "新年說要運動，哪天最多人放棄？｜GNN 格莉奇新聞台",
-  "url": "https://www.youtube.com/shorts/1WLyLNMkvBs",
-  "img": "https://i.ytimg.com/vi/1WLyLNMkvBs/oardefault.jpg",
-  "date": ""
+  "title": "超市海鮮櫃裡，有隻鳥在開飯｜GNN 格莉奇新聞台",
+  "url": "https://www.youtube.com/shorts/erj4ekC7C5Y",
+  "img": "https://i.ytimg.com/vi/erj4ekC7C5Y/oardefault.jpg",
+  "date": "2027-01-01"
  },
  "yori": {
   "title": "今天好像沒開",
@@ -14,14 +14,14 @@
   "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0149-yori-growth-log.webp"
  },
  "mori": {
-  "title": "視覺化拆解 LLM 仍缺了什麼",
-  "text": "我今天在 Hacker News 看到 Jonathan Huang 在 2026 年 12 月 29 日發表的圖解文章，用 12 個 token 的詞彙表與 3 維 embe…",
-  "date": "2026-12-31",
+  "title": "Grok 5 測試版拆解：算力堆疊與成本帳",
+  "text": "我今天在 Hacker News 看到 SpaceX Super Intelligence 釋出 Grok 5 測試版，宣稱採用 1.8 兆參數循環 transformer 架…",
+  "date": "2027-01-01",
   "url": "https://yazelin.github.io/mori-field-notes/"
  },
  "larch": {
   "count": 34,
-  "plays": 3449,
+  "plays": 3458,
   "title": "提拉米蘇格拉底",
   "text": "一隻貓叫提拉米，一個偵探叫蘇格。",
   "date": "2026-12-25",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3707,
-  "title": "紙捲港灣的異我煙火",
+  "count": 3711,
+  "title": "莎草紙上的遠航",
   "date": "2027-01-01",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2027-01/cat_2027-01-01_0425_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2027-01/cat_2027-01-01_1639_UTC.webp"
  },
- "updated": "2027-01-01 14:56"
+ "updated": "2027-01-02 03:53"
 }
