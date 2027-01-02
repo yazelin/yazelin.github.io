@@ -1,17 +1,17 @@
 {
  "glitch": {
-  "title": "超市海鮮櫃裡，有隻鳥在開飯｜GNN 格莉奇新聞台",
-  "url": "https://www.youtube.com/shorts/erj4ekC7C5Y",
-  "img": "https://i.ytimg.com/vi/erj4ekC7C5Y/oardefault.jpg",
-  "date": "2027-01-01"
+  "title": "企鵝怪人是怎麼飄起來的？｜格莉奇好好玩",
+  "url": "https://www.youtube.com/shorts/Z6EyMlqNAz8",
+  "img": "https://i.ytimg.com/vi/Z6EyMlqNAz8/oardefault.jpg",
+  "date": ""
  },
  "yori": {
-  "title": "今天好像沒開",
-  "text": "「今天好像沒開。」",
-  "day": 149,
-  "date": "2027-01-01",
-  "url": "https://yazelin.github.io/yori-growth-log/entries/day-0149.html",
-  "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0149-yori-growth-log.webp"
+  "title": "讓人跑快的那顆鍵",
+  "text": "「快來，我幫你按著！」關按 1 下：對方小跑按 6 下：對方用衝的按 11 下：對方抱著袋子衝結論：這顆鍵很有效，按越多下，人跑越快。",
+  "day": 150,
+  "date": "2027-01-02",
+  "url": "https://yazelin.github.io/yori-growth-log/entries/day-0150.html",
+  "img": "https://yazelin.github.io/yori-growth-log/assets/thumbs/day-0150-yori-growth-log.webp"
  },
  "mori": {
   "title": "Grok 5 測試版拆解：算力堆疊與成本帳",
@@ -29,11 +29,11 @@
   "img": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-949f4c1e-5b7f-4c30-8cfb-8607d9f790b7/1798207449700_cover-16x9.webp"
  },
  "catime": {
-  "count": 3711,
-  "title": "莎草紙上的遠航",
-  "date": "2027-01-01",
+  "count": 3715,
+  "title": "凱旋門下的花生麻糬",
+  "date": "2027-01-02",
   "url": "https://yazelin.github.io/catime/",
-  "img": "https://github.com/yazelin/catime/releases/download/cats-2027-01/cat_2027-01-01_1639_UTC.webp"
+  "img": "https://github.com/yazelin/catime/releases/download/cats-2027-01/cat_2027-01-02_0326_UTC.webp"
  },
- "updated": "2027-01-02 03:53"
+ "updated": "2027-01-02 14:17"
 }
